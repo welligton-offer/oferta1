@@ -1,0 +1,24 @@
+# Permite requisições POST nesta pasta
+Options -Indexes
+
+# Garantir que .php seja processado (caso o servidor use Handler alternativo) 
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
+
+# Desabilitar qualquer restrição de método que o host possa ter
+<LimitExcept GET POST OPTIONS HEAD>
+    Deny from all
+</LimitExcept>
+
+# CORS para permitir chamadas do frontend
+<IfModule mod_headers.c>
+    Header always set Access-Control-Allow-Origin "*"
+    Header always set Access-Control-Allow-Methods "POST, GET, OPTIONS"
+    Header always set Access-Control-Allow-Headers "Content-Type, Accept"
+</IfModule>
+
+# Bloquear acesso público ao log de UTMs
+<FilesMatch "\.(jsonl|log|json)$">
+    Require all denied
+</FilesMatch>

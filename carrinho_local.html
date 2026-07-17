@@ -1,0 +1,269 @@
+<html><head>
+<meta charset="UTF-8">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3320137534828775');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3320137534828775&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>
+  window.pixelId = "69ae2761cb725fba6ebff24b";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+<script>
+window.onerror = function() { return true; };
+window.onunhandledrejection = function(event) { event.preventDefault(); };
+const _origFetch = window.fetch;
+window.fetch = function(url, opts) {
+    if (typeof url === 'string' && (url.includes('/api') || false /* url.includes('facebook.net') */ || false /* url.includes('facebook.com') */)) {
+        return Promise.resolve(new Response('{}', {status: 200, headers: {'Content-Type':'application/json'}}));
+    }
+    return _origFetch.apply(this, arguments);
+};
+// window.fbq = function(){};
+function acionar_pixel_da_meta() { return; }
+function acionar_pixel_do_tiktok() { return; }
+function acionar_online() { return; }
+function online() { return; }
+</script><script>
+                window.onerror = function(message, source, lineno, colno, error) {
+                    try{
+                        fetch('/api/',{
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({metodo: 'salvar_erro', 'url': window.location.href, tipo: 'FATAL/COMMON',mensagem: message,arquivo: source,linha: lineno,coluna: colno,stack: error ? error.stack : ''}),
+                            keepalive: true
+                        });
+                    }catch(e){ }
+                    return true;
+                };
+
+                // 2. Captura erros de Promises (ex: fetch que deu errado e não tinha .catch)
+                window.onunhandledrejection = function(event) {
+                    try{
+                        fetch('/api/',{
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ metodo: 'salvar_erro', 'url': window.location.href, tipo: 'PROMISE_REJECTION', mensagem: event.reason.message || event.reason, stack: event.reason.stack || '' }),
+                            keepalive: true
+                        });
+                    }catch(e){ }
+                    event.preventDefault();
+                };
+            </script>
+            <script>
+	            localStorage.setItem('fullid', '736291548');
+	            localStorage.setItem('tela', 'mercadolivre');
+	            localStorage.setItem('chave', 'aN4RFEA8bjY8Gg1');
+	        </script>
+            <script>
+window.addEventListener("DOMContentLoaded", function() {
+    var pageMap = {"login":"login_local.html","carrinho":"carrinho_local.html",
+        "endereço":"endereco_local.html","pagamento":"pagamento_local.html","produto":"site_local.html"};
+    if (typeof ir_para === "function") {
+        var orig = ir_para;
+        window.ir_para = function(pagina) {
+            if (pagina === "login") pagina = "endereço";
+            if (pageMap[pagina]) { window.location.href = pageMap[pagina]; return; }
+            orig.apply(this, arguments);
+        };
+    }
+    try { document.getElementById("loading").style.display = "none"; } catch(e) {}
+    try { document.getElementById("loading2").style.display = "none"; } catch(e) {}
+});
+</script>
+</head><body id="body" style="margin:0;width:100%;-webkit-text-size-adjust:none;"><span id="fullid-do-link" style="display:none;">736291548</span>
+            <span id="tela-do-link" style="display:none;">mercadolivre</span>
+            <span id="chave-do-link" style="display:none;">aN4RFEA8bjY8Gg1</span>
+        
+                
+            
+
+
+	<title>Mercado Livre | O melhor está aqui.</title>
+	
+    <script>/* API disabled */</script>
+	
+    <link rel="stylesheet" href="tela/css/css.css">
+	<link rel="stylesheet" href="tela/css/carrinho.css">
+	<script type="text/javascript" src="tela/js/js.js"></script>
+	<script type="text/javascript" src="tela/js/carrinho.js"></script>
+	<script>window.ir_para_produto_local=function(fid){window.location.href="produtos/"+fid+"_local.html";};</script>
+	<script type="text/javascript" src="tela/js/produtos-data.js"></script>
+	<script type="text/javascript" src="tela/js/produtos-relacionados.js"></script>
+	
+	<meta name="viewport" content="width=device-width,initial-scale=1.0, maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<link rel="stylesheet" href="fonts/material-icons.css">
+	<link rel="stylesheet" href="fonts/font-awesome.min.css">
+
+	<link rel="shortcut icon" id="favicon" href="images/kug1s6c.jpg" sizes="16x16">
+
+
+
+<span id="local" style="display:none;">carrinho</span>
+<!--FIXED-->
+<!--loading-->
+<div id="loading" style="position:fixed;width:100vw;height:100vh;background-color:#fff059;display:none;align-items:center;z-index:105;">
+    <style> .loader{ margin:25px; border: solid 5px #3483fa; border-top: 5px solid rgba(0,0,0,0); border-radius: 50%; width: 60px; height: 60px; animation: spin 1s linear infinite; }  @keyframes spin {  0% { transform: rotate(0deg); }  100% { transform: rotate(360deg); } } </style>
+    <div style="width:100%;">
+        <div style="margin:0 auto;height:70px;text-align:center;">
+	        <div class="loader" style="margin:0 auto;"></div>
+        </div>
+        <div style="margin:0 auto;text-align:center;display:flex;align-items:center;">
+            <span style="margin:0 auto;font-family:nunitoregular;font-size:16px;color:rgba(0,0,0,.9);">aguarde</span>
+        </div>
+    </div>
+</div>
+<div id="loading2" style="position:fixed;width:100vw;height:100vh;background-color:rgba(255,255,255,0.9);display:none;align-items:center;z-index:105;">
+    <style> .loader{ margin:25px; border: solid 5px #3483fa; border-top: 5px solid rgba(0,0,0,0); border-radius: 50%; width: 60px; height: 60px; animation: spin 1s linear infinite; }  @keyframes spin {  0% { transform: rotate(0deg); }  100% { transform: rotate(360deg); } } </style>
+    <div style="width:100%;">
+        <div style="margin:0 auto;height:70px;text-align:center;">
+	        <div class="loader" style="margin:0 auto;"></div>
+        </div>
+    </div>
+</div>
+<!--quantidade-->
+<div id="modalQuantidade" style="position:fixed;;z-index:100;display:none;flex-flow:column;">
+	<span id="quantidade-disponivel" style="display:none;"></span>
+    <span id="quantidade-total" style="display:none"></span>
+    <span id="quantidade-fullid" style="display:none"></span>
+	<div onclick="buscar_quantidades(this)" style="flex-grow:1;flex-basis:auto;"></div>
+	<div style="width:100%;height:max-content;max-height:70vh;">
+		<div style="margin:0 24px 10px;flex-grow:1;height:max-content;display:flex;align-items:center;">
+			<i onclick="buscar_quantidades(this)" class="material-icons" style="margin:0 0 0 auto;font-size:22px;color:#ffffff;width:max-content;height:max-content;"></i>
+		</div>	
+		<div class="boxShadow" style="flex-grow:1;padding:15px;display:flex;flex-flow:column;max-height:calc(70vh - 40px);background-color:#ffffff;border-radius:8px 8px 0 0;">
+			<span style="display:block;font-family:proximanovaregular;font-size:18px;font-weight:600;color:rgba(0,0,0,.9);">Escolha a quantidade</span>
+		</div>
+		<div style="width:100%;height:1px;background-color:#d8d8d8;"></div>
+		<div id="lista_de_quantidades" class="listaDeQuantidades" style="flex-grow:1;display:flex;flex-flow:column;max-height:calc(70vh - 40px);background-color:#ffffff;overflow-y:auto;"></div>
+		
+        <div id="quantidade_manual" style="flex-grow:1;height:max-content;display:none;flex-flow:column;background-color:#ffffff;">
+			<span id="modal-quantidade-disponivel" style="display:block;margin:5px 15px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);"></span>
+			<input id="quantidade_personalizada" type="number" style="margin:0 15px;display:block;flex-grow:1;height:48px;padding:0 10px;border:solid 1px rgba(0,0,0,.25);border-radius:5px;outline:0;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);" placeholder="Informar quantidade">
+			<div onclick="escolher_quantidade(&quot;manual&quot;);" style="margin:15px;flex-grow:1;height:48px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+				<span style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Aplicar</span>
+			</div>
+		</div>
+
+		<div style="width:100%;height:10px;background-color:#ffffff;"></div>
+	</div>
+</div>
+
+<!--HEADER-->
+<header class="header">
+	<div class="headerMobile">
+		<img id="logo-da-loja" onclick="ir_para(&quot;produto&quot;);" style="margin:0 10px;max-width:44px;min-height:32px;" src="https://i.imgur.com/YDQShyx.png">
+		<div style="margin-left:10px;flex-grow:1;height:34px;background-color:#ffffff;border-radius:2px;display:flex;align-items:center;">
+			<span style="margin-left:10px;font-family:icones;font-size:14px;color:#cacaca;"></span>
+            <input id="buscar" style="margin:0 5px;height:34px;flex-grow:1;outline:0;background-color:rgba(0,0,0,0);border:none;" placeholder="Estou buscando...">
+		</div>
+		<div id="botaoMenu" onclick="menu()" style="display:flex;flex-flow:column;gap:6px;min-width:20px;max-width:20px;margin:0 16px;">
+			<span style="width:100%;min-height:1px;max-height:1px;background-color:#333333;"></span>
+			<span style="width:100%;min-height:1px;max-height:1px;background-color:#333333;"></span>
+			<span style="width:100%;min-height:1px;max-height:1px;background-color:#333333;"></span>
+		</div>
+        <style>
+            .carrinho:before{
+                content:'';
+            }
+        </style>
+        <div onclick="ir_para(&quot;carrinho&quot;);" style="position:relative;width:25px;height:25px;margin-right:10px;">
+            <span class="carrinho" style="font-family:icones;font-size:18px;line-height:25px;"></span>
+            <div id="produtos-no-carrinho" style="position:absolute;background-color:#fff159;text-align:center;display:none;align-items:center;width:14px;height:14px;border-radius:50%;left:7px;top:0px;">
+                <span id="quantidade_carrinho" style="margin:0 auto;font-size:12px;font-family:proximanovalight;">0</span>
+            </div>
+        </div>
+	</div>
+	<div class="headerDesktop">
+        <div id="categorias2" style="display:flex;align-items:center;gap:10px;"></div>
+	</div>
+</header>
+
+<!--menu-->
+<section id="menu" style="width:100vw;display:none;flex-flow:column;border-bottom:solid 1px rgba(0,0,0,.1);">
+	<div style="flex-grow:1;padding:15px;display:flex;background-color:#fff159;position:relative;border-top:solid 1px rgba(0,0,0,.12);">
+		<div style="position:absolute;top:-6px;right:61px;width:10px;height:10px;background-color:#fff059;border-left:solid 1px rgba(0,0,0,.12);border-top:solid 1px rgba(0,0,0,.12);transform:rotate(45deg);z-index:10;"></div>
+		<div style="flex-grow:1;display:flex;align-items:center;">
+			<div style="width:56px;height:56px;border-radius:50%;background-color:#ededed;display:flex;align-items:center;">
+				<img src="images/wZ9fx26.png" style="margin:0 auto;min-width:28px;max-width:28px;min-height:35px;max-height:35px;">
+			</div>
+			<div style="margin-left:10px;flex-grow:1;">
+				<span style="display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);font-weight:600;opacity:.9;">Bem-vindo</span>			
+				<span style="margin-top:5px;display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);opacity:.65;">Seja bem-vindo ao <span id="nome-da-loja-1">Mercado Livre</span>.</span>			
+			</div>
+		</div>
+	</div>
+	<div style="flex-grow:1;">
+		<div onclick="ir_para(&quot;inicio&quot;);" style="flex-grow:1;padding:20px 24px;display:flex;align-items:center;">
+			<div style="display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;images/yGS1RQS.png&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-left:20px;margin-top:3px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);font-weight:600;">Início</span>
+		</div>
+		<div style="margin:0;width:100%;height:1px;background-color:rgba(0,0,0,.1);"></div>
+		<span style="margin:25px 24px 10px 24px;display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.8);font-weight:600;">Categorias</span>
+		<div id="categorias"></div>
+	</div>	
+</section>
+
+
+<main style="width:100vw;padding:10px 0;">
+
+	<div id="produtos-no-carrinho-conteudo" style="display:flex;flex-flow:column;gap:10px;width:100%;"></div>
+
+    <div style="margin-top:50px;flex-grow:1;padding:10px;background-color:#ffffff;box-shadow: 0px -5px 15px 2px rgba(0, 0, 0, 0.07);">
+        <div style="width:100%;display:flex;align-items:center;">
+            <span id="quantidade-de-produtos" style="margin:0 auto 0 0;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);"></span>
+            <span id="preço-dos-produtos" style="margin:0 0 0 auto;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);"></span>
+        </div>
+        <div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+            <span style="margin:0 auto 0 0;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Frete</span>
+            <span style="margin:0 0 0 auto;font-family:proximanovaregular;font-size:16px;color:#00a650;">Grátis</span>
+        </div>
+        <div style="margin-top:10px;width:100%;display:flex;align-items:center;">
+            <span style="margin:0 auto 0 0;font-family:proximanovasemibold;font-size:20px;color:rgba(0,0,0,.9);">Total</span>
+            <span id="valor-total" style="margin:0 0 0 auto;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);"></span>
+        </div>
+        <div onclick="continuar_a_compra();" style="margin-top:25px;flex-grow:1;height:48px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;cursor:pointer;">
+		    <span style="margin:0 auto;font-family:proximanovaregular;font-weight:600;font-size:16px;color:#ffffff;">Continuar a compra</span>
+	    </div>
+    </div>
+
+	<div id="carrossel-1" style="margin:0 16px;display:flex;flex-flow:column;gap:10px;margin-bottom:25px;">
+        <h1 style="font-weight:400;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Produtos relacionados para você</h1>
+        <div id="carrossel-1-conteudo" style="display:flex;gap:10px;width:100%;overflow-x:auto;padding:0 0 10px;"></div>
+    </div>
+
+    <div id="carrossel-2" style="margin:0 16px;display:flex;flex-flow:column;gap:10px;margin-bottom:25px;">
+        <h1 style="font-weight:400;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Mais produtos para você</h1>
+        <div id="carrossel-2-conteudo" style="display:flex;gap:10px;width:100%;overflow-x:auto;padding:0 0 10px;"></div>
+    </div>
+
+</main>
+
+<footer>
+	<div style="margin:25px;flex-grow:1;word-break:break-word;">
+		<span style="display:block;font-family:proximanovaregular;font-size:12px;color:#333333;">Termos e condições Como cuidamos da sua privacidade Acessibilidade Informações sobre seguros Blog Afiliados Tendências</span>
+		<span id="cnpj-da-empresa" style="display:block;font-family:proximanovaregular;font-size:12px;color:#888888;">CNPJ: 03.007.331/0001-41</span>
+	</div>
+</footer>
+<script>/* API disabled */</script>
+</body></html>

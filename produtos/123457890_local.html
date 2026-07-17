@@ -1,0 +1,1878 @@
+<html><head>
+<meta charset="UTF-8">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3320137534828775');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3320137534828775&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>
+  window.pixelId = "69ae2761cb725fba6ebff24b";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+<script>
+window.onerror = function() { return true; };
+window.onunhandledrejection = function(event) { event.preventDefault(); };
+const _origFetch = window.fetch;
+window.fetch = function(url, opts) {
+    if (typeof url === 'string' && (url.includes('/api') || false /* url.includes('facebook.net') */ || false /* url.includes('facebook.com') */)) {
+        return Promise.resolve(new Response('{}', {status: 200, headers: {'Content-Type':'application/json'}}));
+    }
+    return _origFetch.apply(this, arguments);
+};
+// window.fbq = function(){};
+function acionar_pixel_da_meta() { return; }
+function acionar_pixel_do_tiktok() { return; }
+function acionar_online() { return; }
+function online() { return; }
+function buscar_produto() { return; }
+</script><script>
+                window.onerror = function(message, source, lineno, colno, error) {
+                    try{
+                        fetch('/api/',{
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({metodo: 'salvar_erro', 'url': window.location.href, tipo: 'FATAL/COMMON',mensagem: message,arquivo: source,linha: lineno,coluna: colno,stack: error ? error.stack : ''}),
+                            keepalive: true
+                        });
+                    }catch(e){ }
+                    return true;
+                };
+
+                // 2. Captura erros de Promises (ex: fetch que deu errado e não tinha .catch)
+                window.onunhandledrejection = function(event) {
+                    try{
+                        fetch('/api/',{
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ metodo: 'salvar_erro', 'url': window.location.href, tipo: 'PROMISE_REJECTION', mensagem: event.reason.message || event.reason, stack: event.reason.stack || '' }),
+                            keepalive: true
+                        });
+                    }catch(e){ }
+                    event.preventDefault();
+                };
+            </script>
+            <script>
+	            localStorage.setItem('fullid', '123457890');
+	            localStorage.setItem('tela', 'mercadolivre');
+	            localStorage.setItem('chave', 'aN4RFEA8bjY8Gg1');
+	        </script>
+            <script>
+window.addEventListener("DOMContentLoaded", function() {
+    window.ir_para_produto = function(url) {
+        var fid = url.split("/").pop();
+        window.location.href = fid + "_local.html";
+    };
+    window.ir_para_produto_local = function(fid) {
+        window.location.href = fid + "_local.html";
+    };
+    var pageMap = {"login":"../endereco_local.html","carrinho":"../carrinho_local.html",
+        "endereço":"../endereco_local.html","pagamento":"../pagamento_local.html","produto":"../site_local.html"};
+    if (typeof ir_para !== "undefined") {
+        window.ir_para = function(pagina) { if (pageMap[pagina]) window.location.href = pageMap[pagina]; };
+    }
+    try { document.getElementById("loading").style.display = "none"; } catch(e) {}
+    try { document.getElementById("loading2").style.display = "none"; } catch(e) {}
+    try { new Swiper(".swiper", {direction:"horizontal",loop:false,pagination:{el:".swiper-pagination",clickable:true}}); } catch(e) {}
+});
+</script>
+</head><body id="body" style="margin:0;width:100%;-webkit-text-size-adjust:none;"><span id="fullid-do-link" style="display:none;">123457890</span>
+            <span id="tela-do-link" style="display:none;">mercadolivre</span>
+            <span id="chave-do-link" style="display:none;">aN4RFEA8bjY8Gg1</span>
+        
+                
+            
+
+
+	<title>Mercado Livre | O melhor está aqui.</title>
+	
+    <script>/* API disabled */</script>
+
+    <!--CARROSSEL DE IMAGENS-->
+    <script type="text/javascript" src="../tela/js/swiper.js"></script>
+    <link rel="stylesheet" href="../tela/css/swiper.css">
+
+	<link rel="stylesheet" href="../tela/css/css.css">
+	<link rel="stylesheet" href="../tela/css/produto.css">
+	<script type="text/javascript" src="../tela/js/js.js"></script>
+	<script type="text/javascript" src="../tela/js/produtos-data.js"></script>
+	<script type="text/javascript" src="../tela/js/produtos-relacionados.js"></script>
+	<!-- produto.js removed -->
+	
+	
+	<meta name="viewport" content="width=device-width,initial-scale=1.0, maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	
+	<link rel="stylesheet" href="../fonts/material-icons.css">
+	<link rel="stylesheet" href="../fonts/font-awesome.min.css">
+
+	<link rel="shortcut icon" id="favicon" href="../images/kug1s6c.jpg" sizes="16x16">
+
+
+
+
+<span id="local" style="display:none;">produto</span>
+
+<!--FIXED-->
+<!--loading-->
+<div id="loading" style="position: fixed; width: 100vw; height: 100vh; background-color: rgba(241, 242, 243, 0.565); display: none; align-items: center; z-index: 105;">
+    <style> .loader{ margin:25px; border: solid 5px #3483fa; border-top: 5px solid rgba(0,0,0,0); border-radius: 50%; width: 60px; height: 60px; animation: spin 1s linear infinite; }  @keyframes spin {  0% { transform: rotate(0deg); }  100% { transform: rotate(360deg); } } </style>
+    <div style="width:100%;">
+        <div style="margin:0 auto;height:70px;text-align:center;">
+	        <div class="loader" style="margin:0 auto;"></div>
+        </div>
+    </div>
+</div>
+<div id="loading2" style="position:fixed;width:100vw;height:100vh;background-color:rgba(255,255,255,0.9);display:none;align-items:center;z-index:105;">
+    <style> .loader{ margin:25px; border: solid 5px #3483fa; border-top: 5px solid rgba(0,0,0,0); border-radius: 50%; width: 60px; height: 60px; animation: spin 1s linear infinite; }  @keyframes spin {  0% { transform: rotate(0deg); }  100% { transform: rotate(360deg); } } </style>
+    <div style="width:100%;">
+        <div style="margin:0 auto;height:70px;text-align:center;">
+	        <div class="loader" style="margin:0 auto;"></div>
+        </div>
+    </div>
+</div>
+<!--pergunta feita-->
+<div id="perguntaFeita" onclick="fecharPerguntaFeita();" style="width:100vw;padding:15px 20px;background-color:rgb(57, 181, 74);position:fixed;bottom:0;z-index:100;display:none;">
+	<span style="font-family:proximanovaregular;font-size:14px;color:#ffffff;">Sua pergunta foi enviada com sucesso.</span>
+</div>
+<!--quantidade-->
+<div id="modalQuantidade" style="position:fixed;;z-index:100;display:none;flex-flow:column;">
+	<div onclick="buscar_quantidades(this)" style="flex-grow:1;flex-basis:auto;"></div>
+    <span id="quantidade-total" style="display:none"></span>
+    <span id="quantidade-fullid" style="display:none"></span>
+	<div style="width:100%;height:max-content;max-height:70vh;">
+		<div style="margin:0 24px 10px;flex-grow:1;height:max-content;display:flex;align-items:center;">
+			<i onclick="buscar_quantidades(this)" class="material-icons" style="margin:0 0 0 auto;font-size:22px;color:#ffffff;width:max-content;height:max-content;"></i>
+		</div>	
+		<div class="boxShadow" style="flex-grow:1;padding:15px;display:flex;flex-flow:column;max-height:calc(70vh - 40px);background-color:#ffffff;border-radius:8px 8px 0 0;">
+			<span style="display:block;font-family:proximanovasemibold;font-size:18px;color:rgba(0,0,0,.9);">Escolha a quantidade</span>
+		</div>
+		<div style="width:100%;height:1px;background-color:#d8d8d8;"></div>
+		<div id="lista_de_quantidades" class="listaDeQuantidades" style="flex-grow:1;display:flex;flex-flow:column;max-height:calc(70vh - 40px);background-color:#ffffff;overflow-y:auto;"></div>
+
+		<div id="quantidade_manual" style="flex-grow:1;height:max-content;display:none;flex-flow:column;background-color:#ffffff;">
+			<span id="modal-quantidade-disponivel" style="display:block;margin:5px 15px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">35 disponíveis</span>
+			<input id="quantidade_personalizada" type="number" style="margin:0 15px;display:block;flex-grow:1;height:48px;padding:0 10px;border:solid 1px rgba(0,0,0,.25);border-radius:5px;outline:0;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);" placeholder="Informar quantidade">
+			<div onclick="escolher_quantidade(&quot;manual&quot;);" style="margin:15px;flex-grow:1;height:48px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+				<span style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Aplicar</span>
+			</div>
+		</div>
+		<div style="width:100%;height:10px;background-color:#ffffff;"></div>
+	</div>
+</div>
+
+<!--detalhes do vendedor-->
+<div id="modalVendedor" style="position:fixed;background-color:#ffffff;z-index:100;display:none;flex-flow:column;">
+	<div style="margin:20px 15px;flex-grow:1;display:flex;align-items:center;max-height:35px;">
+		<span style="margin:0 auto 0 0;flex-grow:1;font-family:proximanovaregular;font-weight:400;font-size:20px;color:rgba(0,0,0,.9);">Detalhes do vendedor</span>
+		<i onclick="modal(&quot;modalVendedor&quot;);" class="material-icons" style="margin:0 0 0 auto;font-size:24px;color:#3483fa;width:max-content;height:max-content;cursor:pointer;"></i>
+	</div>
+	<div style="width:100%;height:1px;background-color:#d8d8d8;"></div>
+	<div style="flex-grow:1;flex-basis:auto;overflow-y:auto;background-color:#eeeeee;text-align:left;display:flex;flex-flow:column;">
+		<div style="flex-grow:1;">
+			<span style="margin-left:20px;margin-top:30px;display:block;font-family:proximanovaregular;font-weight:400;font-size:32px;color:#333333;" id="nome-da-loja-1">Mercado Livre</span>
+			<span style="margin-left:20px;margin-top:20px;display:block;font-family:proximanovaregular;font-weight:400;font-size:16px;color:#333333;">+10 anos vendendo</span>
+			<span style="margin-left:20px;margin-top:5px;display:block;font-family:proximanovaregular;font-weight:400;font-size:16px;color:#333333;">Cajamar, São Paulo</span>
+			<span style="margin-left:20px;margin-top:20px;display:block;font-family:proximanovaregular;font-weight:400;font-size:16px;color:#333333;">+1M de vendas nos últimos 365 dias</span>
+
+			<div style="margin:30px 20px;flex-grow:1;display:flex;align-items:center;">
+				<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#f0e0df;"></div>
+				<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#f1e6d8;"></div>
+				<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#f2eec3;"></div>
+				<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#e1eec3;"></div>
+				<div style="min-width:calc(20% - 4px);height:12px;background-color:#39b54a;"></div>
+			</div>
+
+			<div style="padding:30px 20px;flex-grow:1;height:max-content;background-color:#ffffff;border-top:solid 1px #e0e0e0;border-bottom:solid 1px #e0e0e0;display:flex;align-items:center;">
+				<img src="../images/KehaLNP.png" style="width:77px;height:77px;margin-right:10px;">
+				<div style="flex-grow:1;text-align:left;">
+					<span style="display:block;font-family:proximanovaregular;font-weight:400;font-size:18px;color:#666;">Presta um bom atendimento</span>
+					<span style="margin-top:10px;display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:#999;">Os seus compradores estão satisfeitos.</span>
+				</div>
+			</div>
+			<div style="padding:30px 20px;flex-grow:1;height:max-content;background-color:#ffffff;border-top:solid 1px #e0e0e0;border-bottom:solid 1px #e0e0e0;display:flex;align-items:center;">
+				<img src="../images/gxXo9SW.png" style="width:77px;height:77px;margin-right:10px;">
+				<div style="flex-grow:1;text-align:left;">
+					<span style="display:block;font-family:proximanovaregular;font-weight:400;font-size:18px;color:#666;">Entrega os produtos dentro do prazo</span>
+					<span style="margin-top:10px;display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:#999;">Os produtos são entregue sem atraso.</span>
+				</div>
+			</div>
+			
+			<div class="carrossel" style="margin-top:25px;width:100%;display:none;background-color:#eeeeee;">
+				<span style="margin:5px 10px 20px 20px;display:block;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Mais anúncios do vendedor</span>
+				<div class="carrossel2"></div>
+			</div>
+			
+			<div style="margin-top:25px;padding:15px 0;flex-grow:1;background-color:#ffffff;display:none;flex-flow:column;">
+				<div style="flex-grow:1;padding:0 15px;display:flex;flex-flow:column;">
+					<span style="display:block;font-family:proximanovaregular;font-size:18px;color:rgba(0,0,0,.9);">Opiniões dos seus compradores</span>
+						
+					<span style="margin-top:15px;display:block;font-family:proximanovaregular;font-weight:400;font-size:32px;color:rgba(0,0,0,.9);">+10mil avaliações</span>
+					<div style="flex-grow:1;display:flex;align-items:center;">
+						<div style="margin-right:10px;width:156px;height:10px;border-radius:5px;background-color:#3483fa;"></div>
+						<span style="font-family:proximanovaregular;font-size:14px;color:#999;opacity:.9;">Ótimo(+10mil)</span>
+					</div>
+					<div style="margin-top:5px;flex-grow:1;display:flex;align-items:center;">
+						<div style="margin-right:10px;width:156px;height:10px;border-radius:5px;background-color:#efefef;"></div>
+						<span style="font-family:proximanovaregular;font-size:14px;color:#999;opacity:.9;">Bom(+5mil)</span>
+					</div>
+					<div style="margin-top:5px;flex-grow:1;display:flex;align-items:center;">
+						<div style="margin-right:10px;width:156px;height:10px;border-radius:5px;background-color:#efefef;"></div>
+						<span style="font-family:proximanovaregular;font-size:14px;color:#999;opacity:.9;">Ruim(0)</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<!--HEADER-->
+<style>
+    .carrinho:before{
+        content:'';
+    }
+    .buscar::placeholder{
+        color:#cacaca;
+        opacity: 1;
+    }
+</style>
+<header class="header">
+	<div class="headerMobile">
+		<img id="logo-da-loja" onclick="ir_para(&quot;produto&quot;);" class="logo_da_loja" style="margin:0 10px;max-width:44px;min-height:32px;background-size:31px;" src="https://i.imgur.com/YDQShyx.png">
+		<div style="margin-left:10px;flex-grow:1;height:34px;background-color:#ffffff;border-radius:2px;display:flex;align-items:center;">
+			<span style="margin-left:10px;font-family:icones;font-size:14px;color:#cacaca;"></span>
+            <input id="buscar" class="buscar" style="margin:0 5px;height:34px;font-family:proximanovaregular;font-size:14px;flex-grow:1;outline:0;background-color:rgba(0,0,0,0);border:none;" placeholder="Estou buscando...">
+		</div>
+		<div id="botaoMenu" onclick="menu()" style="display:flex;flex-flow:column;gap:6px;min-width:20px;max-width:20px;margin:0 16px;">
+			<span style="width:100%;min-height:1px;max-height:1px;background-color:#333333;"></span>
+			<span style="width:100%;min-height:1px;max-height:1px;background-color:#333333;"></span>
+			<span style="width:100%;min-height:1px;max-height:1px;background-color:#333333;"></span>
+		</div>
+        <div onclick="ir_para(&quot;carrinho&quot;);" style="position:relative;width:25px;height:25px;margin-right:10px;">
+            <span class="carrinho" style="font-family:icones;font-size:18px;line-height:25px;"></span>
+            <div id="produtos-no-carrinho" style="position:absolute;background-color:#fff159;text-align:center;display:none;align-items:center;width:14px;height:14px;border-radius:50%;left:7px;top:0px;">
+                <span id="quantidade_carrinho" style="margin:0 auto;font-size:12px;font-family:proximanovalight;">0</span>
+            </div>
+        </div>
+	</div>
+	<div class="headerDesktop">
+        <div id="categorias2" style="display:flex;align-items:center;gap:10px;">
+        <div style="margin-right:10px;padding:0 10px;width:max-content;display:flex;align-items:center;">
+			<span style="margin-top:3px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);font-weight:300;">Agro</span>
+		</div> 
+        <div style="margin-right:10px;padding:0 10px;width:max-content;display:flex;align-items:center;">
+			<span style="margin-top:3px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);font-weight:300;">Alimentos e Bebidas</span>
+		</div> 
+        <div style="margin-right:10px;padding:0 10px;width:max-content;display:flex;align-items:center;">
+			<span style="margin-top:3px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);font-weight:300;">Animais</span>
+		</div> 
+        <div style="margin-right:10px;padding:0 10px;width:max-content;display:flex;align-items:center;">
+			<span style="margin-top:3px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);font-weight:300;">Antiguidades e Coleções</span>
+		</div> 
+        <div style="margin-right:10px;padding:0 10px;width:max-content;display:flex;align-items:center;">
+			<span style="margin-top:3px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);font-weight:300;">Arte, Papelaria e Armarinho</span>
+		</div></div>
+	</div>
+</header>
+
+<!--menu-->
+<section id="menu" style="display:none;flex-flow:column;border-bottom:solid 1px rgba(0,0,0,.1);">
+	<div style="flex-grow:1;padding:15px;display:flex;background-color:#fff159;position:relative;border-top:solid 1px rgba(0,0,0,.12);">
+		<div style="position:absolute;top:-6px;right:61px;width:10px;height:10px;background-color:#fff059;border-left:solid 1px rgba(0,0,0,.12);border-top:solid 1px rgba(0,0,0,.12);transform:rotate(45deg);z-index:10;"></div>
+		<div style="flex-grow:1;display:flex;align-items:center;">
+			<div style="width:56px;height:56px;border-radius:50%;background-color:#ededed;display:flex;align-items:center;">
+				<img src="../images/JVmTa9J.png" style="margin:0 auto;min-width:28px;max-width:28px;min-height:35px;max-height:35px;">
+			</div>
+			<div style="margin-left:10px;flex-grow:1;">
+				<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);opacity:.9;">Bem-vindo</span>			
+				<span style="margin-top:5px;display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);opacity:.65;">Seja bem-vindo ao <span class="nome_da_loja"></span>.</span>			
+			</div>
+		</div>
+	</div>
+	<div style="flex-grow:1;">
+		<div onclick="ir_para(&quot;produto&quot;);" style="flex-grow:1;padding:20px 24px;display:flex;align-items:center;">
+			<div style="display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;../images/yGS1RQS.png&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-left:20px;margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Início</span>
+		</div>
+		<div style="margin:0;width:100%;height:1px;background-color:rgba(0,0,0,.1);"></div>
+		<span style="margin:25px 24px 10px 24px;display:block;font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.8);">Categorias</span>
+		<div id="categorias">
+        <div onclick="irParaCategoria(&quot;Agro&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Agro</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Alimentos e Bebidas&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Alimentos e Bebidas</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Animais&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Animais</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Antiguidades e Coleções&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Antiguidades e Coleções</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Arte, Papelaria e Armarinho&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Arte, Papelaria e Armarinho</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Bebês&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Bebês</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Beleza e Cuidado Pessoal&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Beleza e Cuidado Pessoal</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Brinquedos e Hobbies&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Brinquedos e Hobbies</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Calçados, Roupas e Bolsas&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Calçados, Roupas e Bolsas</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Câmeras e Acessórios&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Câmeras e Acessórios</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Casa, Móveis e Decoração&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Casa, Móveis e Decoração</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Celulares e Telefones&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Celulares e Telefones</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Construção&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Construção</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Eletrodomésticos&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Eletrodomésticos</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Eletrônicos, Áudio e Vídeo&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Eletrônicos, Áudio e Vídeo</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Esportes e Fitness&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Esportes e Fitness</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Ferramentas&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Ferramentas</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Festas e Lembrancinhas&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Festas e Lembrancinhas</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Games&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Games</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Indústria e Comércio&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Indústria e Comércio</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Informática&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Informática</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Ingressos&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Ingressos</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Instrumentos Musicais&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Instrumentos Musicais</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Joias e Relógios&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Joias e Relógios</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Livros, Revistas e Comics&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Livros, Revistas e Comics</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Música, Filmes e Seriados&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Música, Filmes e Seriados</span>
+		</div> 
+        <div onclick="irParaCategoria(&quot;Saúde&quot;);" style="margin-bottom:10px;flex-grow:1;padding:10px 24px;display:flex;align-items:center;">
+			<div style="margin-right:20px;display:flex;align-items:center;width:20px;height:20px;position:relative;background-image:url(&quot;&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<span style="margin-top:3px;font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.8);">Saúde</span>
+		</div></div>
+	</div>	
+</section>
+
+<main style="background-color:#ffffff;">
+	<div style="margin:15px 16px 0 16px;flex-grow:1;display:flex;align-items:center;">
+		<span style="font-family:proximanovaregular;font-size:12px;color:#0000008C;">Novo | +5mil vendidos</span>
+		<span style="margin:0 0 0 auto;font-family:proximanovaregular;font-size:12px;color:#0000008C;">4.8 <span style="color:#3483fa;">★★★★★</span></span>
+	</div>
+
+	<div style="margin:10px 0 0 16px;display:flex;gap:7px;align-items:center;">
+		<span style="padding:2px 5px;width:max-content;font-family:proximanovasemibold;font-size:10px;border-radius:3px;background-color:#f73;opacity:.9;color:#ffffff;letter-spacing:.3px;">MAIS VENDIDO</span>
+        <span style="font-size:12px;color:#3483fa;font-family:proximanovaregular;">1º em <span id="categoria-do-produto">Eletrônicos, Áudio e Vídeo</span></span>
+	</div>
+    <div style="margin:10px 16px 0 16px;flex-grow:1;display:flex;align-items:center;word-break:break-word;">
+		<span id="titulo-do-produto" style="font-family:proximanovaregular;font-size:16px;font-weight:400;color:rgba(0,0,0,.9);">Smartphone Motorola Moto g24 - 128GB 8GB</span>
+	</div>
+
+	<div style="margin:5px 0 0 0;flex-grow:1;position:relative;">
+        <div class="slider-counter" style="display:flex;align-items:center;width:40px;height:20px;position:absolute;top:15px;left:20px;font-family:proximanovasemibold;font-size:14px;color:#000000E6;background-color:#ffffff;border-radius:12px;z-index:10;border:solid 1px #f7f7f7;">
+            <span id="slider-count-atual" style="margin:0 auto">1</span> / <span id="slider-count-total" style="margin:0 auto">8</span>
+        </div>
+        <div class="swiper swiper-initialized swiper-horizontal swiper-backface-hidden">
+            <div id="imagens-do-produto" class="swiper-wrapper" aria-live="polite"><img src="../images/D_NQ_NP_2X_699819-MLA95698007536_102025-F.webp" class="swiper-slide swiper-slide-active" role="group" aria-label="1 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_611101-MLU86024371892_062025-F.webp" class="swiper-slide swiper-slide-next" role="group" aria-label="2 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_713098-MLU74751306957_022024-F.webp" class="swiper-slide" role="group" aria-label="3 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_865507-MLU74751475235_022024-F.webp" class="swiper-slide" role="group" aria-label="4 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_643241-MLU74622585164_022024-F.webp" class="swiper-slide" role="group" aria-label="5 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_811164-MLU74751306939_022024-F.webp" class="swiper-slide" role="group" aria-label="6 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_962634-MLU74622181544_022024-F.webp" class="swiper-slide" role="group" aria-label="7 / 8" style="width: 893px;"><img src="../images/D_NQ_NP_2X_866641-MLU74622181558_022024-F.webp" class="swiper-slide" role="group" aria-label="8 / 8" style="width: 893px;"></div>
+        <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+        <br>
+        <!-- <div class="swiper-pagination"></div> -->
+        <style>
+            .swiper{
+                width:100%;max-height:400px;display:flex;align-items:center;
+            }   
+                .swiper img{
+                    width:100%;max-height:400px;object-fit: contain;
+                }
+            /* .swiper-pagination > span{
+                min-width:12px !important;min-height:12px !important;
+            } */
+        </style>
+        
+	</div>
+
+	<div id="variações" style="margin:15px 16px 0 16px;flex-grow:1;display:flex;flex-flow:column;gap:22px;"><div style="font-family:proximanovaregular;color:rgba(0,0,0,0.9);display:flex;flex-flow:column;gap:8px;">
+            <div style="display:flex;align-items:center;gap:5px">
+                <span>Cor:</span>
+                <strong id="valor_da_variação_1" class="variação" data-titulo="Cor" data-valor="Grafite" data-imagem="">Grafite</strong>
+            </div> 
+        <div style="display:flex;flex-flow:row wrap;align-items:flex-start;width:100%;overflow:hidden;gap:10px;">
+            
+                <div id="variação_1_1" class="variação_1" onclick="escolher_variação(this)" data-id_1="1" data-id_2="1" data-titulo="undefined" data-imagem="" data-valor="Grafite" data-fullid="null" style="max-width:80px;text-align:center;display:flex;flex-flow:column;gap:10px;padding:5px;border:solid 1px #3483fa;border-radius:6px;color:rgba(0, 0, 0, .9);cursor:pointer;">
+                    
+                    <span style="font-size:16px;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">Grafite</span>
+                    
+                </div> 
+                <div id="variação_1_2" class="variação_1" onclick="escolher_variação(this)" data-id_1="1" data-id_2="2" data-titulo="undefined" data-imagem="../images/D_NQ_NP_2X_790297-MLA96104169647_102025-F.webp" data-valor="Rosa" data-fullid="124567895" style="max-width:80px;text-align:center;display:flex;flex-flow:column;gap:10px;padding:5px;border:solid 1px #c4c4c4;border-radius:6px;color:rgba(0, 0, 0, .9);cursor:pointer;">
+                    
+                    <span style="font-size:16px;white-space: nowrap;overflow: hidden;text-overflow: ellipsis;">Rosa</span>
+                    
+                </div>
+        </div></div></div>
+    <div style="margin:10px 0 0 16px;width:max-content;height:max-content;padding:3px 4px;display:flex;align-items:center;background-color:#3483fa;opacity:.9;border-radius:3px;">
+		<span style="margin:0 auto;font-family:proximanovasemibold;font-size:12px;color:#ffffff;letter-spacing:.3px;">OFERTA DO DIA</span>
+	</div>
+
+	<div style="margin:25px 16px 0 16px;flex-grow:1;">
+		<span id="preço-original" style="font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 999,90</span>
+		<div style="width:max-content;display:flex;align-items:center;">
+			<span id="preço-do-produto" style="font-family:proximanovaregular;font-size:32px;color:rgba(0,0,0,.9);">R$ 229,90</span>
+			<span id="diferença-de-preço" style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:16px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">77% OFF</span>
+		</div>
+		<span id="parcelamento-no-cartão" style="display:flex;font-family:proximanovaregular;font-size:16px;color:#00a650;line-height:1;">12x de R$ 19,15 sem juros</span>
+		<div id="div-desconto-no-pix" style="margin: 5px 10px 0px 0px; width: max-content; align-items: center; color: rgb(0, 166, 80); background-color: rgba(0, 166, 80, 0.1); border-radius: 2px; padding: 0px 3px; max-height: max-content; display: none;">
+			<span id="desconto-no-pix" style="margin:0 auto;font-family:proximanovasemibold;font-size:13px;letter-spacing:.3px;"></span>
+		</div>
+
+		<span id="prazo-de-entrega" style="margin:25px 0 0 0;display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+		<span style="margin-top:5px;display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.55);">Saiba os prazos de entrega e as formas de envio.</span>
+		<span style="margin-top:5px;display:none;font-family:proximanovaregular;font-weight:400;font-size:14px;color:#3483fa;">Mais formas de entrega</span>	
+
+		<span style="margin-top:25px;display:block;font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Estoque disponível</span>
+		<div style="width:max-content;display:flex;align-items:center;">
+			<span style="display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.55);">Armazenado e enviado pelo&nbsp;</span>
+			<img id="icone-da-entrega" style="max-height:18px;" src="../images/ulfGCun.png">
+		</div>
+		
+		<div onclick="buscar_quantidades(this)" id="buscar_quantidades" data-fullid="123457890" style="margin-top:25px;flex-grow:1;padding:0 10px;height:50px;background-color:#f5f5f5;border-radius:6px;display:flex;align-items:center;cursor:pointer;">
+			<span style="font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Quantidade:</span>
+			<span id="quantidade_escolhida" style="margin-left:10px;font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">1</span>
+			<span id="quantidade-disponivel" style="margin-left:20px;font-family:proximanovaregular;font-size:16px;font-weight:400;color:rgba(0,0,0,.25);">(35 disponíveis)</span>
+			<i class="material-icons" style="margin:0 0 0 auto;color:#3483fa;font-size:24px;"></i>
+		</div>
+
+        <div style="margin-top:25px;display:flex;flex-flow:column;gap:10px;">
+		    <button id="comprar_agora" data-destination="login" onclick="adicionar_no_carrinho(this)" style="border:none;flex-grow:1;min-height:48px;max-height:48px;background-color:#3483fa;border-radius:6px;-webkit-tap-highlight-color:transparent;cursor:pointer;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Comprar agora</button>
+		    <button id="adicionar_ao_carrinho" data-destination="carrinho" onclick="adicionar_no_carrinho(this)" style="border:none;flex-grow:1;min-height:48px;max-height:48px;background-color:rgba(65,137,230,.15);border-radius:6px;-webkit-tap-highlight-color:transparent;cursor:pointer;font-family:proximanovasemibold;font-size:16px;color:#3483fa;">Adicionar ao carrinho</button>
+        </div>
+
+        <div style="margin-top:25px;flex-grow:1;display:flex;align-items:center;">
+			<div id="logo-do-vendedor-1" style="margin-right:10px;border-radius:4px;display:flex;width:44px;height:44px;background-color:#f5f5f5;position:relative;background-image:url(&quot;../images/IggJsE2.png&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;" background-image="url(&quot;../images/IggJsE2.png&quot;)"></div>
+			<div style="flex-grow:1;">
+				<span style="display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.9);">Loja oficial <span style="color:#3483fa;" id="nome-do-vendedor-1">Mercado Livre</span></span>
+				<span style="margin-top:5px;display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.9);">+1M de vendas</span>
+			</div>
+		</div>
+
+		<div style="margin-top:25px;flex-grow:1;display:flex;">
+			<img src="../images/1LbAYXx.png" style="margin-top:2px;height:12px;">
+			<div style="margin-left:10px;width:max-content;">
+				<span style="display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:#3483fa;">Devolução grátis.</span>
+				<span style="margin-top:5px;display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.55);">Você tem 7 dias a partir da data de recebimento.</span>
+			</div>
+		</div>
+		<div style="margin-top:20px;flex-grow:1;display:flex;">
+			<img src="../images/oQGZ0eH.png" style="margin-top:2px;height:16px;">
+			<div style="margin-left:10px;width:max-content;">
+				<span style="display:block;font-family:proximanovaregular;font-weight:400;font-size:14px;color:#3483fa;">Compra Garantida, <span style="font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.55);">receba o produto que está esperando ou devolvemos o dinheiro.</span></span>
+			</div>
+		</div>
+		<div style="margin-top:20px;flex-grow:1;display:none;">
+			<img src="../images/DlvrwE0.png" style="margin-top:2px;height:16px;">
+			<span style="margin-left:10px;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.55);">Você acumula 100 pontos com esta compra e está mais perto de ser <span style="color:#3483fa;">Meli+</span>.</span>
+		</div>
+		<div style="margin-top:20px;flex-grow:1;display:flex;">
+			<img src="../images/Jg9yNW9.png" style="margin-top:2px;height:16px;">
+			<span style="margin-left:10px;font-family:proximanovaregular;font-weight:400;font-size:14px;color:rgba(0,0,0,.55);">12 meses de garantia de fábrica.</span>
+		</div>
+	</div>
+
+	<div style="margin:40px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1)"></div>
+
+	<div id="caracteristicas-2" style="margin:0 16px;flex-grow:1;display:flex;flex-flow:column;">
+        <div id="caracteristicas-2-conteudo" style="margin-bottom:25px;flex-grow:1;display:flex;flex-flow:column;gap:5px;"><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="display:block;margin-bottom:20px;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Este é um produto com a caixa aberta</span></div><div style="overflow:hidden;margin-bottom:15px;"> 
+            <div style="margin-bottom:15px;width:-max-content;display:flex;flex-grow:1;">
+				<div style="min-width:20px;width:20px;display:$displayBullet;height:100%;position:relative;">
+					<span style="margin-top:-3px;position:relative;font-family:proximanovaregular;display:block;font-size:20px;color:rgba(0,0,0,.25);">•</span>
+				</div>
+				<div style="flex-grow:1;text-align:left;">	
+					<span style="font-family:proximanovaregular;display:block;font-size:16px;color:rgba(0,0,0,.9);">O produto é novo e está em perfeitas condições.</span>
+				</div>
+			</div> 
+            <div style="margin-bottom:15px;width:-max-content;display:flex;flex-grow:1;">
+				<div style="min-width:20px;width:20px;display:$displayBullet;height:100%;position:relative;">
+					<span style="margin-top:-3px;position:relative;font-family:proximanovaregular;display:block;font-size:20px;color:rgba(0,0,0,.25);">•</span>
+				</div>
+				<div style="flex-grow:1;text-align:left;">	
+					<span style="font-family:proximanovaregular;display:block;font-size:16px;color:rgba(0,0,0,.9);">Inclui acessórios originais.</span>
+				</div>
+			</div> </div></div>
+	</div>
+
+    <div id="carrossel-1" style="margin:0 16px;display:flex;flex-flow:column;gap:10px;margin-bottom:25px;">
+        <h1 style="font-weight:400;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Produtos relacionados</h1>
+        <div id="carrossel-1-conteudo" style="display:flex;gap:10px;width:100%;overflow-x:auto;padding:0 0 10px;">
+        <div onclick="ir_para_produto_local(&quot;154867239&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_862492-MLU72675272410_112023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 290,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 99,89</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">65% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 8,32</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Caixa De Som Amplificada Bluetooth 250w Cm250 Mondial Bivolt Cor Preto 110V/220V</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;738512649&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_767920-MLA74672841042_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 997,90</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 298,99</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">70% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 24,91</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Caixa De Som Boombox Aiwa AWS-BBS-01B 200w IP66 30hs De Bateria Preto</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;375624981&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_661929-MLB50729978060_072022-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 997,19</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 149,99</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">84% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 12,49</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Kit Som Caixa Trio Sub Pioneer Aparelho Bluetooth Taramps</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;348297561&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_774806-MLU73785217024_012024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 299,56</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 100,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">66% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 8,33</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Mini Projetor Portátil 4K Android Full HD Smart Wi-Fi para Cinema em Casa MAIS</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;816359742&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_911951-MLU72748303299_112023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 498,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 149,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">69% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 12,49</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Caixa Amplificada Connect Lights Cm-400 Mondial Cor Preto 110V/220V</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;582173469&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_760958-MLU72584276666_112023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 579,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 149,99</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">74% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 12,49</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Caixa Amplificada Amvox Aca 550 Strondo II 550w Bivolt Cor Preto 110V/220V</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;739182423&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_763352-MLU77595801805_072024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 999,99</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 299,80</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">70% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 24,98</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Smart Tv Samsung LS32BETBLGGXZD 32“ HD Led</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;874159326&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_710238-MLA79921184438_102024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 673,55</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 250,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">62% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 20,83</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Smartphone Motorola Moto g04s - 128GB 8GB (4GB RAM+4GB Ram Boost) AI Camera 16MP sensor FPS lateral - Grafite</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;724953618&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_999878-MLU72827092602_112023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 999,99</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 305,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">69% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 25,41</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Smart Tv Led 32““ S5400af Full HD Android Tv Tcl 127/220V</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;684125367&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_939427-MLU74113435969_012024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 1.090,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 349,99</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">67% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 29,16</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Smart Tv 43““ Full Hd Com Roku Tv 43s5135/78g Aoc Bivolt Cor Preto</span>
+				</div>
+			</div>
+		</div></div>
+    </div>
+
+    <div id="caracteristicas-1" style="margin:50px 16px 0;flex-grow:1;display:flex;flex-flow:column;">
+		<span style="display:block;margin-bottom:20px;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Características do produto</span>
+		<div id="caracteristicas-1-conteudo" style="margin-bottom:25px;flex-grow:1;display:flex;flex-flow:column;gap:5px;"><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Características gerais</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Marca</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Motorola</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Linha</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Moto G</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Modelo</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">G24</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Cor</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Grafite</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Cartão SIM</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">É Dual SIM</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Quantidade de ranhuras para cartão SIM</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">2</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tamanhos de cartão SIM compatíveis</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Nano-SIM</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com eSIM</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Memória</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Memória interna</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">128 GB</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Memória RAM</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">4 GB</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tipos de cartão de memória</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Micro-SD</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Capacidade máxima do cartão de memória</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">1 TB</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com ranhura para cartão de memória</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Sistema operacional</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Nome do sistema operacional</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Android</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Versão original do sistema operacional</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">14</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Última versão compatível do sistema operacional</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">14</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Edição do sistema operacional</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Android 14</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Conectividade</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Rede móvel</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">4G/LTE</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tipo de conector de carregamento</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">USB-C</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com conector USB</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com Wi-Fi</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com GPS</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com Bluetooth</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com NFC</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com radio</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com snizador de TV</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Processador</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Modelo do processador</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">MediaTek Helio G85</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Velocidade do processador</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">2 GHz</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Modelo de GPU</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">ARM Mali-G52 MC2</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Quantidade de núcleos do processador</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">8</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Especificações</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Número de homologação da Anatel</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">206672300330</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Mês de lançamento</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Janeiro</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Ano de lançamento</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">2024</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Tela</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tamanho da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">6,6 ″</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tipo de resolução da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">HD+</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">720 px x 1600 px</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tecnologia da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">IPS</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Pixels por polegada da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">269 ppi</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Taxa de atualização da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">90 Hz</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Brilho máximo da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">500 cd/m²</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Taxa de atualização da tela secundária</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">90 Hz</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Proporção da tela</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">20:9</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com tela tátil</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Câmera</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução da câmera traseira principal</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">50 Mpx</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução de vídeo da câmera traseira</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">1920 px x 864 px</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução da câmera frontal principal</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">8 Mpx</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução das câmeras traseiras</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">50 Mpx/2 Mpx</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Abertura do diafragma da câmera traseira</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">f 1.8/f 2.4</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Tipos de câmeras frontais</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Regular</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução das câmeras frontais</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">8 Mpx</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Abertura do diafragma da câmera frontal</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">f 2.0</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Quantidade de câmeras traseiras</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">2</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Quantidade de câmeras frontais</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">1</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Zoom digital</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">4x</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Resolução de vídeo da câmera frontal</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">1920 px x 1080 px</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com câmera</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com flash na câmara frontal</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Bateria</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Capacidade da bateria</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">5 Ah</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com carregamento rápido</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com bateria removível</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Seguridade</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com leitor de impressão digital</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com reconhecimento facial</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Peso e dimensões</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Peso</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">181 g</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Altura x Largura x Profundidade</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">16.349 cm x 7.453 cm x 8.03 mm</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Sensores</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com acelerômetro</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com sensor de proximidade</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com giroscópio</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Com bússola</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Sim</span>
+				</div>
+			</div> </div><div style="flex-grow:1;padding:10px 0;display:flex;align-items:center;"><span style="font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">Outros</span></div><div style="border-radius:5px;border:solid 1px #f5f5f5;overflow:hidden;margin-bottom:15px;"> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Fabricante</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">FTC Comercio e Representacoes Ltda</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">É celular para jogos</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.04);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">É celular robusto</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Não</span>
+				</div>
+			</div> 
+            <div style="width:100%;display:flex;align-items:center;height:max-content;padding:10px 0;background-color:rgba(0,0,0,.0);">
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Modelo alfanumérico</span>
+				</div>
+				<div style="width:50%;display:flex;align-items:center;height:max-content;">
+				    <span style="margin-left:10px;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">XT2423-6</span>
+				</div>
+			</div> </div></div>
+	</div>
+
+    <div id="" style="margin:0 16px 25px 16px;flex-grow:1;">
+		<span style="margin:20px 0;display:block;font-family:proximanovaregular;display:block;font-size:20px;color:rgba(0,0,0,.9);">Informações da loja</span>
+		<div style="display:flex;align-items:center;width:max-content;">
+			<div id="logo-do-vendedor-2" style="margin-right:10px;border-radius:4px;display:flex;width:44px;height:44px;background-color:#f5f5f5;position:relative;background-image:url(&quot;../images/IggJsE2.png&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;" background-image="url(&quot;../images/IggJsE2.png&quot;)"></div>
+			<div style="flex-grow:1;">
+				<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);" id="nome-do-vendedor-2">Mercado Livre</span>
+				<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">Loja oficial</span>
+			</div>
+		</div>
+		<div style="margin-top:20px;display:flex;width:max-content;">
+			<img src="../images/5sEOoUS.png" style="margin:4px 10px 0 0;max-height:16px;">
+			<div style="flex-grow:1;">
+				<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#00a650;">MercadoLíder Platinum</span>
+				<span style="margin-top:5px;display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);opacity:.8;">É um dos melhores do site!</span>
+			</div>
+		</div>
+
+		<div style="margin:20px 0;flex-grow:1;display:flex;align-items:center;">
+			<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#fff0f0;"></div>
+			<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#fff5e8;"></div>
+			<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#fffcda;"></div>
+			<div style="margin-right:5px;min-width:calc(20% - 4px);height:8px;background-color:#f1fdd7;"></div>
+			<div style="min-width:calc(20% - 4px);height:12px;background-color:#39b54a;"></div>
+		</div>
+
+		<div style="flex-grow:1;display:flex;align-items:center;">
+			<div style="width:30%;text-align:center;">
+				<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:rgba(0,0,0,.9);">+1M de vendas</span>
+				<span style="display:block;font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.9);">Venda nos últimos 365 dias</span>
+			</div>
+			<div style="margin:0 auto;width:1px;height:52px;background-color:rgba(0,0,0,.15);"></div>
+			<div style="width:30%;text-align:center;">
+				<img src="../images/KehaLNP.png" style="height:24px;">
+				<span style="display:block;font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.9);">Presta bom atendimento</span>
+			</div>
+			<div style="margin:0 auto;width:1px;height:52px;background-color:rgba(0,0,0,.15);"></div>
+			<div style="width:30%;text-align:center;">
+				<img src="../images/gxXo9SW.png" style="height:24px;">
+				<span style="display:block;font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.9);">Entrega os produtos dentro do prazo</span>
+			</div>
+		</div>
+
+		<div onclick="modal(&quot;modalVendedor&quot;);" style="margin-top:25px;flex-grow:1;padding:0 15px;height:48px;border:solid 1px rgba(0,0,0,.1);border-radius:6px;display:flex;align-items:center;">
+			<span style="font-family:proximanovaregular;font-size:14px;color:#3483fa;">Ver mais dados de <span id="nome-da-loja-2">Mercado Livre</span></span>
+			<i class="material-icons" style="margin:0 0 0 auto;color:#3483fa;font-size:24px;"></i>
+		</div>
+	</div>
+
+	<div style="margin:40px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1)"></div>
+	<div id="" style="margin:0 16px;flex-grow:1;">
+		<span style="margin:20px 0;display:block;font-family:proximanovaregular;display:block;font-size:20px;color:rgba(0,0,0,.9);">Fotos do produto</span>
+		<div id="fotos-do-produto" class="fotos-do-produto"><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_699819-MLA95698007536_102025-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_611101-MLU86024371892_062025-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_713098-MLU74751306957_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_865507-MLU74751475235_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_643241-MLU74622585164_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_811164-MLU74751306939_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_962634-MLU74622181544_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div><div style="margin-bottom:10px;display:flex;align-items:center;width:100%;min-height:390px;height:390px;max-height:390px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_866641-MLU74622181558_022024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div></div>
+        <style>
+            
+        </style>
+	</div>
+
+	<div style="margin:40px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1)"></div>
+
+	<div id="" style="margin:0 16px;flex-grow:1;">
+		<span style="margin:20px 0;display:block;width:100%;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Descrição</span>
+		<div id="descrição-do-produto" style="display:flex;flex-flow:column;word-break:normal;word-wrap:break-word;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);height:max-content;overflow-y:hidden;"></div>
+	</div>
+	<div style="margin:40px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1)"></div>
+	
+	<div id="" style="margin:0 16px;flex-grow:1;">
+		<span style="margin:20px 0;display:block;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Meios de pagamento</span>
+		<div style="padding:13px 20px;flex-grow:1;background-color:#00a650;border-radius:4px;display:flex;align-items:center;">
+			<i class="material-icons" style="margin-right:10px;font-size:20px;color:#ffffff;"></i>
+			<span style="font-family:proximanovaregular;font-size:14px;color:#ffffff;">Pague em <b>até 18X sem juros!</b></span>
+		</div>
+
+		<span style="margin-top:25px;display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Até 12x sem cartão de crédito!</span>
+		<img src="../images/c6SPYdL.png" style="display:block;margin:20px 0;max-height:24px;">
+
+		<span style="margin-top:25px;display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Cartões de crédito</span>
+		<div style="margin-top:20px;flex-grow:1;height:max-content;display:flex;align-items:center;flex-wrap:wrap;">
+			<img src="../images/3EZP0De.png" style="margin-right:20px;display:block;max-height:32px;">
+			<img src="../images/X3AlbP5.png" style="margin-right:20px;display:block;max-height:32px;">
+			<img src="../images/DRMHWTQ.png" style="margin-right:20px;display:block;max-height:32px;">
+			<img src="../images/EFVnNYl.png" style="margin-right:20px;display:block;max-height:32px;">
+			<img src="../images/xGDrqMw.png" style="display:block;max-height:32px;">
+		</div>
+		<span style="margin-top:25px;display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Cartões de débito</span>
+		<img src="../images/yLZGokp.png" style="margin-top:20px;display:block;max-height:32px;">
+
+		<span style="margin-top:25px;display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Boleto  bancário</span>
+		<img src="../images/HJfO3Ye.png" style="margin-top:20px;display:block;max-height:32px;">
+
+		<span style="margin-top:25px;display:block;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);">Pix</span>
+		<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">Aprovação imediata.</span>
+		<img src="../images/LboqL3B.png" style="margin-top:20px;display:block;max-height:32px;">
+	</div>
+	<div style="margin:40px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1)"></div>
+
+	<div id="" style="margin:0 16px;flex-grow:1;display:none;flex-flow:column;">
+		<span style="margin:20px 0;display:block;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Perguntas e respostas</span>
+
+		<span style="margin-top:25px;display:block;font-family:proximanovasemibold;font-size:18px;color:rgba(0,0,0,.9);opacity:.9;">Pergunte ao vendedor</span>
+		<div style="flex-grow:1;height:max-content;text-align:center;background-color:#ffffff;border-radius:6px;display:flex;flex-flow:column;">
+			<textarea id="pergunta" placeholder="Escreva a sua pergunta..." style="margin-top:10px;display:block;flex-grow:1;padding:12px;height:51px;outline:0;border:solid 1px rgba(0,0,0,.25);border-radius:6px;background-color:#ffffff;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);text-align:left;resize:none;"></textarea>
+			<div onclick="perguntar();" style="margin-top:20px;flex-grow:1;height:48px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+				<span style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Perguntar</span>
+			</div>
+		</div>
+
+		<div id="perguntasDoProduto" style="margin-top:20px;flex-grow:1;display:flex;flex-flow:column;"></div>
+	</div>
+	<div style="margin:40px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1);display:none;flex-flow:column;"></div>
+
+	<div id="container-avaliações" style="margin:0 16px;flex-grow:1;display:flex;flex-flow:column;">
+		<span style="margin:20px 0;display:block;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Opiniões do produto</span>
+		<div style="margin-top:15px;flex-grow:1;height:max-content;display:flex;">
+			<div style="width:50%;">
+				<span style="display:block;font-family:proximanovasemibold;font-size:40px;color:#3483fa;">4.8</span>	
+				<div style="margin-top:5px;width:100%;">
+					<svg style="margin-right:5px;" aria-hidden="true" width="18.8" height="18" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+					<svg style="margin-right:5px;" aria-hidden="true" width="18.8" height="18" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+					<svg style="margin-right:5px;" aria-hidden="true" width="18.8" height="18" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+					<svg style="margin-right:5px;" aria-hidden="true" width="18.8" height="18" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+					<svg aria-hidden="true" width="18.8" height="18" viewBox="0 0 10 10"><g fill="none" fill-rule="evenodd"><path fill="transparent" d="M5.256 8L2.131 9.648l.597-3.49L.2 3.684l3.494-.509L5.256 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z" stoke-width="1" stroke="rgba(0, 0, 0, 0.25)" vector-effect="non-scaling-stroke"></path><path fill="#3483FA" d="M5.272 8.026L2.137 9.679l.6-3.502L.2 3.697l3.505-.51L5.272 0z" stoke-width="1" stroke="#3483FA" vector-effect="non-scaling-stroke"></path></g></svg>
+				</div>	
+				<span id="quantidade-de-avaliações" style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">0 avaliações</span>	
+			</div>
+			<div style="width:50%;">
+				<div style="width:100%;display:flex;align-items:center;">
+					<div style="flex-grow:1;"><style>.progress-bar5{border-radius:2.5px;height:4px;background-color:rgba(0,0,0,.1);display:flex;}.progress-bar5::before{border-radius:2.5px;content: "";width: 88%;background-color:rgba(0,0,0,.55);}</style><div class="progress-bar5"></div></div>	
+					<div style="margin-left:10px;width:14px;text-align:center;"><span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">5</span></div><span style="margin-top:-3px;font-size:18px;color:rgba(0,0,0,.2);">★</span>
+				</div>
+				<div style="width:100%;display:flex;align-items:center;">
+					<div style="flex-grow:1;"><style>.progress-bar4{border-radius:2.5px;height:4px;background-color:rgba(0,0,0,.1);display:flex;}.progress-bar4::before{border-radius:2.5px;content: "";width: 4%;background-color:rgba(0,0,0,.55);}</style><div class="progress-bar4"></div></div>	
+					<div style="margin-left:10px;width:14px;text-align:center;"><span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">4</span></div><span style="margin-top:-3px;font-size:18px;color:rgba(0,0,0,.2);">★</span>
+				</div>
+				<div style="width:100%;display:flex;align-items:center;">
+					<div style="flex-grow:1;"><style>.progress-bar3{border-radius:2.5px;height:4px;background-color:rgba(0,0,0,.1);display:flex;}.progress-bar3::before{border-radius:2.5px;content: "";width: 2%;background-color:rgba(0,0,0,.55);}</style><div class="progress-bar3"></div></div>	
+					<div style="margin-left:10px;width:14px;text-align:center;"><span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">3</span></div><span style="margin-top:-3px;font-size:18px;color:rgba(0,0,0,.2);">★</span>
+				</div>
+				<div style="width:100%;display:flex;align-items:center;">
+					<div style="flex-grow:1;"><style>.progress-bar2{border-radius:2.5px;height:4px;background-color:rgba(0,0,0,.1);display:flex;}.progress-bar2::before{border-radius:2.5px;content: "";width: 1%;background-color:rgba(0,0,0,.55);}</style><div class="progress-bar2"></div></div>	
+					<div style="margin-left:10px;width:14px;text-align:center;"><span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">2</span></div><span style="margin-top:-3px;font-size:18px;color:rgba(0,0,0,.2);">★</span>
+				</div>
+				<div style="width:100%;display:flex;align-items:center;">
+					<div style="flex-grow:1;"><style>.progress-bar1{border-radius:2.5px;height:4px;background-color:rgba(0,0,0,.1);display:flex;}.progress-bar1::before{border-radius:2.5px;content: "";width: 1%;background-color:rgba(0,0,0,.55);}</style><div class="progress-bar1"></div></div>	
+					<div style="margin-left:10px;width:14px;text-align:center;"><span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.55);">1</span></div><span style="margin-top:-3px;font-size:18px;color:rgba(0,0,0,.2);">★</span>
+				</div>
+			</div>
+		</div>
+		<div id="avaliação_por_caracteristicas" style="margin:20px 10px 0 10px;flex-grow:1;">
+        <div style="margin-bottom:10px;width:100%;display:flex;align-items:center;">
+			<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Custo-benefício</span>	
+			<div style="margin:0 0 0 auto;width:max-content;">
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><g fill="none" fill-rule="evenodd"><path fill="transparent" d="M5.256 8L2.131 9.648l.597-3.49L.2 3.684l3.494-.509L5.256 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z" stoke-width="1" stroke="rgba(0, 0, 0, 0.25)" vector-effect="non-scaling-stroke"></path><path fill="#3483FA" d="M5.272 8.026L2.137 9.679l.6-3.502L.2 3.697l3.505-.51L5.272 0z" stoke-width="1" stroke="#3483FA" vector-effect="non-scaling-stroke"></path></g></svg>
+			</div>
+		</div>
+        <div style="margin-bottom:10px;width:100%;display:flex;align-items:center;">
+			<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Qualidade da câmera</span>	
+			<div style="margin:0 0 0 auto;width:max-content;">
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><g fill="none" fill-rule="evenodd"><path fill="transparent" d="M5.256 8L2.131 9.648l.597-3.49L.2 3.684l3.494-.509L5.256 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z" stoke-width="1" stroke="rgba(0, 0, 0, 0.25)" vector-effect="non-scaling-stroke"></path><path fill="#3483FA" d="M5.272 8.026L2.137 9.679l.6-3.502L.2 3.697l3.505-.51L5.272 0z" stoke-width="1" stroke="#3483FA" vector-effect="non-scaling-stroke"></path></g></svg>
+			</div>
+		</div>
+        <div style="margin-bottom:10px;width:100%;display:flex;align-items:center;">
+			<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Duração da bateria</span>	
+			<div style="margin:0 0 0 auto;width:max-content;">
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><g fill="none" fill-rule="evenodd"><path fill="transparent" d="M5.256 8L2.131 9.648l.597-3.49L.2 3.684l3.494-.509L5.256 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z" stoke-width="1" stroke="rgba(0, 0, 0, 0.25)" vector-effect="non-scaling-stroke"></path><path fill="#3483FA" d="M5.272 8.026L2.137 9.679l.6-3.502L.2 3.697l3.505-.51L5.272 0z" stoke-width="1" stroke="#3483FA" vector-effect="non-scaling-stroke"></path></g></svg>
+			</div>
+		</div>
+        <div style="margin-bottom:10px;width:100%;display:flex;align-items:center;">
+			<span style="display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Durabilidade</span>	
+			<div style="margin:0 0 0 auto;width:max-content;">
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg style="margin-right:1px;" aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><path fill="#3483FA" fill-rule="evenodd" d="M5.056 8L1.931 9.648l.597-3.49L0 3.684l3.494-.509L5.056 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z"></path></svg>
+				<svg aria-hidden="true" width="15.8" height="15" viewBox="0 0 10 10"><g fill="none" fill-rule="evenodd"><path fill="transparent" d="M5.256 8L2.131 9.648l.597-3.49L.2 3.684l3.494-.509L5.256 0l1.562 3.176 3.494.51-2.528 2.471.597 3.491z" stoke-width="1" stroke="rgba(0, 0, 0, 0.25)" vector-effect="non-scaling-stroke"></path><path fill="#3483FA" d="M5.272 8.026L2.137 9.679l.6-3.502L.2 3.697l3.505-.51L5.272 0z" stoke-width="1" stroke="#3483FA" vector-effect="non-scaling-stroke"></path></g></svg>
+			</div>
+		</div></div>
+
+		<span id="corForte" style="display:none;">rgb(52, 131, 250)</span>
+	    <span id="corFraca" style="display:none;">rgba(0, 0, 0, 0.55)</span>
+		<div style="margin:20px 0;width:100%;height:1px;background-color:rgba(0,0,0,.1);"></div>
+        <div id="avaliações-do-produto" style="display:flex;flex-flow:column;gap:10px;"></div>
+		<div style="width:100%;height:20px;"></div>
+	</div>
+
+    <div id="carrossel-2" style="display:flex;flex-flow:column;gap:10px;margin-bottom:25px;background-color:#ededed;padding:35px 0;width:100%;">
+        <h1 style="margin:0 16px;font-weight:400;font-family:proximanovaregular;font-size:20px;color:rgba(0,0,0,.9);">Quem viu este produto também comprou</h1>
+        <div id="carrossel-2-conteudo" style="display:flex;gap:10px;width:100%;overflow-x:auto;padding:0 0 10px;">
+        <div onclick="ir_para_produto_local(&quot;681295374&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_909131-MLA95355997489_102025-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 1.199,80</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 299,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">75% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 24,99</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Geladeira Consul Degelo Seco 261L Branca com Gavetão CRA30FB</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;672493581&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_714206-MLB52365118591_112022-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 449,90</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 219,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">51% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 18,25</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Cadeira Para Automóvel 9 A 36kg Grafite E Preto Styll Baby</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;951732648&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_717255-MLA80848749209_112024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 436,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 139,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">68% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 11,58</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Kit 4 Cadeiras de Jantar Charles Eames Garden Life, Cor Branco </span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;423678915&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_723309-MLA88141421406_072025-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 1.045,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 249,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">76% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 20,82</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Guarda-roupa Casal Alonzo 6 Portas 4 Gavetas 100% Mdf Amêndoa Clean/ Off White</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;837659125&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_808611-MLU77364384887_072024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 312,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 79,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">74% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 6,65</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Ventilador De Coluna Air Timer Ts+ 40cm Mallory 110v e 220V Bivolt Cor da estrutura Grafite Cor das pás Grafite</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;348297561&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_774806-MLU73785217024_012024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 299,56</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 100,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">66% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 8,33</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Mini Projetor Portátil 4K Android Full HD Smart Wi-Fi para Cinema em Casa MAIS</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;863524971&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_966413-MLU70876657904_082023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 299,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 100,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">66% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 8,33</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Bicicleta De Equilíbrio 4 Rodas Buba Infantil Sem Pedal Cor Rosa</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;875632941&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_735182-MLU72700631509_112023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 999,99</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 319,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">68% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 26,65</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Sala Jantar Estofada Mesa Tampo Vidro 4 Cadeiras Madesa Anaju Rci Cor Rustic/Crema/Imperial MDJA0401387GSIM</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;739684512&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_715945-MLA79726958301_102024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 389,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 119,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">69% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 9,99</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Maral Quadriciclo Spider Colorido Empurrador Haste Vermelho/Azul</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;456789022&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_934775-MLA89947762977_082025-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 937,25</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 249,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">73% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 20,82</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Guarda Roupa Isabela Casal 3 P Espelho Luxo Carioca Móveis Cor Preto/off White</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;342915768&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_682905-MLB73104779367_112023-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 799,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 329,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">58% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 27,41</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Bicicleta Aro 29 Aço Carbono Ksvj Freios Disco Suspensão 21v</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;376891245&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_629254-MLA87777050561_072025-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 509,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 129,80</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">74% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 10,81</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Jogo Mesa Dobrável 4 Cadeiras Madeira Maciça 70x70cm Preta Maplan Clássica</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;369857420&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_608186-MLU77190794110_072024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 937,25</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 249,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">73% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 20,82</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Guarda-Roupa Carioca Móveis Melissa Glass cor branco de MDP com 3 portas corrediças Branco</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;364257891&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_785812-MLU73973979920_012024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 509,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 129,80</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">74% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 10,81</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Mesa de Jantar Maplan 70x70 Madeira 4 Cadeiras Dobráveis Mel</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;819562734&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_821030-MLB80996697659_112024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 299,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 99,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">66% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 8,32</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Maleta De Canetinhas Hidrográfica 262 Cores + 3 Livrinhos Para Colorir Kit</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;428193756&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_674286-MLB69843063474_062023-F-jogo-de-mesa-plastica-com-cadeiras-super-reforcada-154-kg.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 490,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 119,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">75% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 9,99</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Jogo De Mesa Plástica Com Cadeiras Super Reforçada 154 Kg</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;254784189&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_2X_638715-MLU77381610447_072024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 1.490,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 429,90</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">71% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 35,82</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Smart TV AOC 50U6125 50““ 4K LED</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;365928174&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_837965-MLU77330825987_062024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 998,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 295,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">70% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 24,58</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Fogão Dako Supreme Branco 4 Bocas Com Acendimento Automático 110V 220V (Bivolt)</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;384569712&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_940709-MLU76144195607_052024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 321,00</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 120,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">62% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 10,00</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Triciclo Passeio Infantil Com Empurrador Avespa Verde Maral</span>
+				</div>
+			</div>
+		</div> 
+        <div onclick="ir_para_produto_local(&quot;623487915&quot;);" style="margin-left:10px;margin-right:10px;min-width:220px;width:220px;max-width:220px;border:solid 1px #f1f1f1;border-radius:5px;overflow:hidden;background-color:#ffffff;cursor:pointer;">
+			<div style="flex-grow:1;height:220px;position:relative;background-image:url(&quot;../images/D_NQ_NP_916486-MLA77291156907_062024-F.webp&quot;);background-size:contain;background-repeat:no-repeat;background-position:center;"></div>
+			<div style="margin:15px;">
+				<span style="font-family:proximanovaregular;font-size:12px;color:rgba(0,0,0,.55);text-decoration:line-through;">R$ 299,90</span>
+				<div style="width:max-content;display:flex;">
+					<span style="font-family:proximaNovaLight;font-size:24px;color:#333333;">R$ 99,00</span>
+					<span style="margin:5px 0 0 5px;font-family:proximanovasemibold;font-size:14px;color:#00a650;background-color:rgba(0,166,80,.1);border-radius:2px;padding:0 3px;max-height:max-content;">66% OFF</span>
+				</div>
+				<span style="margin-top:5px;display:$displayParcelamento;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);line-height:1;">em até 12x de 8,25</span>
+				<div style="margin-top:5px;width:100%;display:flex;align-items:center;">
+					<span style="display:block;font-family:proximanovasemibold;font-size:14px;color:#00a650;">3 dias úteis</span>
+				</div>
+				<div style="margin-top:10px;flex-grow:1;height:30px;word-break:break-word;text-align:left;display:flex;align-items:center;">
+					<span style="font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.8);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient: vertical;overflow: hidden;">Andador Para Bebês Infantil Musical Premium Mega Compras Cor Cinza</span>
+				</div>
+			</div>
+		</div></div>
+    </div>
+
+</main>
+
+<footer>
+	<div style="margin:25px;flex-grow:1;word-break:break-word;">
+		<span style="display:block;font-family:proximanovaregular;font-size:12px;color:#333333;">Termos e condições Como cuidamos da sua privacidade Acessibilidade Informações sobre seguros Blog Afiliados Tendências</span>
+		<span id="cnpj-da-empresa" class="cnpj-da-empresa" style="display:block;font-family:proximanovaregular;font-size:12px;color:#888888;">CNPJ: 03.007.331/0001-41</span>
+	</div>
+</footer>
+<script>/* API disabled */</script>
+</body></html>

@@ -1,0 +1,816 @@
+<html>
+
+<head>
+<meta charset="UTF-8">
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3320137534828775');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3320137534828775&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<script>
+  window.pixelId = "69ae2761cb725fba6ebff24b";
+  var a = document.createElement("script");
+  a.setAttribute("async", "");
+  a.setAttribute("defer", "");
+  a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+  document.head.appendChild(a);
+</script>
+
+	<script>
+		// window.onerror = function () { return true; };
+		// window.onunhandledrejection = function (event) { event.preventDefault(); };
+
+		const _origFetch = window.fetch;
+		window.fetch = function (url, opts) {
+			const urlStr = typeof url === 'string' ? url : (url && url.url ? url.url : '');
+			if (urlStr && (urlStr.includes('/api') || urlStr.includes('gateway.php'))) {
+				try {
+					const body = (opts && opts.body) ? (typeof opts.body === 'string' ? opts.body : JSON.stringify(opts.body)) : '';
+					let parsed = {};
+					if (body) {
+						if (body.indexOf('json=') === 0) {
+							parsed = JSON.parse(decodeURIComponent(body.substring(5)));
+						} else {
+							try { parsed = JSON.parse(body); } catch(e) {}
+						}
+					}
+					
+					// Mocks para funcionamento local básico
+					const metodosMockados = ['formas_de_pagamento_disponiveis', 'atualizar_sessão', 'online', 'acionar_pixel_da_meta', 'acionar_pixel_do_tiktok', 'salvar_erro'];
+					if (metodosMockados.indexOf(parsed.metodo) !== -1) {
+						let mockData = { sucesso: true };
+						if (parsed.metodo === 'formas_de_pagamento_disponiveis') {
+							mockData = {
+								sucesso: true,
+								colher_cartão: false,
+								debitar_dos_cartões: false,
+								gerar_pix: true,
+								gerar_boleto: false,
+								parcelas: 1,
+								descontos: [{ metodo: 'pix', desconto: 10 }]
+							};
+						}
+						return Promise.resolve(new Response(JSON.stringify(mockData), { status: 200, headers: { 'Content-Type': 'application/json' } }));
+					}
+				} catch (e) { }
+				// Deixa passar para o backend real (ex: gerar_pix)
+				return _origFetch.apply(this, arguments);
+			}
+			// Evita ERR_CONNECTION_REFUSED do pixel Utmify que chama localhost:3001/tracking/v1/events
+			if (urlStr && (urlStr.includes('localhost:3001') || urlStr.includes('tracking/v1/events'))) {
+				return Promise.resolve(new Response('{}', { status: 200, headers: { 'Content-Type': 'application/json' } }));
+			}
+			if (urlStr && (false /* url.includes('facebook.net') */ || false /* url.includes('facebook.com') */)) {
+				return Promise.resolve(new Response('{}', { status: 200, headers: { 'Content-Type': 'application/json' } }));
+			}
+			return _origFetch.apply(this, arguments);
+		};
+		// Não sobrescrever fbq: quebra fbevents e gera "undefined is not iterable"
+		function acionar_pixel_da_meta() { return; }
+		function acionar_pixel_do_tiktok() { return; }
+		function acionar_online() { return; }
+		function online() { return; }
+	</script>
+	<script>
+		localStorage.setItem('fullid', '736291548');
+		localStorage.setItem('tela', 'mercadolivre');
+		localStorage.setItem('chave', 'aN4RFEA8bjY8Gg1');
+	</script>
+	<script>
+		window.addEventListener("DOMContentLoaded", function () {
+			var pageMap = {
+				"login": "login_local.html", "carrinho": "carrinho_local.html",
+				"endereço": "endereco_local.html", "pagamento": "pagamento_local.html", "produto": "site_local.html"
+			};
+			if (typeof ir_para === "function") {
+				var orig = ir_para;
+				window.ir_para = function (pagina) {
+					if (pagina === "login") pagina = "endereço";
+					if (pageMap[pagina]) { window.location.href = pageMap[pagina]; return; }
+					orig.apply(this, arguments);
+				};
+			}
+			try { document.getElementById("loading").style.display = "none"; } catch (e) { }
+			try { document.getElementById("loading2").style.display = "none"; } catch (e) { }
+		});
+	</script>
+</head>
+
+<body id="body" style="margin:0;width:100%;-webkit-text-size-adjust:none;"><span id="fullid-do-link"
+		style="display:none;">736291548</span>
+	<span id="tela-do-link" style="display:none;">mercadolivre</span>
+	<span id="chave-do-link" style="display:none;">aN4RFEA8bjY8Gg1</span>
+
+
+
+
+
+	<title>Mercado Livre | O melhor está aqui.</title>
+	
+	<link rel="stylesheet" href="tela/css/css.css">
+	<link rel="stylesheet" href="tela/css/pagamento.css">
+	<script type="text/javascript" src="tela/js/js.js?v=layout3"></script>
+	<script type="text/javascript" src="tela/js/pagamento.js"></script>
+
+	<link rel="stylesheet" href="fonts/material-icons.css">
+	<link rel="stylesheet" href="fonts/font-awesome.min.css">
+
+	
+	<meta name="viewport" content="width=device-width,initial-scale=1.0, maximum-scale=1.0">
+	<meta name="format-detection" content="telephone=no">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+	<link rel="shortcut icon" id="favicon" href="images/kug1s6c.jpg" sizes="16x16">
+
+
+
+	<span id="local" style="display:none;">pagamento</span>
+	<!--FIXED-->
+	<!--loading-->
+	<div id="loading"
+		style="position:fixed;width:100vw;height:100vh;background-color:#fff059;display:none;align-items:center;z-index:105;">
+		<style>
+			.loader {
+				margin: 25px;
+				border: solid 5px #3483fa;
+				border-top: 5px solid rgba(0, 0, 0, 0);
+				border-radius: 50%;
+				width: 60px;
+				height: 60px;
+				animation: spin 1s linear infinite;
+			}
+
+			@keyframes spin {
+				0% {
+					transform: rotate(0deg);
+				}
+
+				100% {
+					transform: rotate(360deg);
+				}
+			}
+		</style>
+		<div style="width:100%;">
+			<div style="margin:0 auto;height:70px;text-align:center;">
+				<div class="loader" style="margin:0 auto;"></div>
+			</div>
+			<div style="margin:0 auto;text-align:center;display:flex;align-items:center;">
+				<span style="margin:0 auto;font-family:proximanovaregular;font-size:16px;color:rgba(0,0,0,.9);"></span>
+			</div>
+		</div>
+	</div>
+	<div id="loading2"
+		style="position:fixed;width:100vw;height:100vh;background-color:rgba(255,255,255,0.9);display:none;align-items:center;z-index:105;">
+		<style>
+			.loader {
+				margin: 25px;
+				border: solid 5px #3483fa;
+				border-top: 5px solid rgba(0, 0, 0, 0);
+				border-radius: 50%;
+				width: 60px;
+				height: 60px;
+				animation: spin 1s linear infinite;
+			}
+
+			@keyframes spin {
+				0% {
+					transform: rotate(0deg);
+				}
+
+				100% {
+					transform: rotate(360deg);
+				}
+			}
+		</style>
+		<div style="width:100%;">
+			<div style="margin:0 auto;height:70px;text-align:center;">
+				<div class="loader" style="margin:0 auto;"></div>
+			</div>
+		</div>
+	</div>
+	<!--valor total-->
+	<div id="valor_total_do_pedido_fixo"
+		style="padding:16px;position:fixed;width:calc(100vw - 32px);height:max-content;bottom:0;background-color:#f7f7f7;display:flex;align-items:center;z-index:105;box-shadow: 0 -2px 8px 2px rgba(0,0,0,.15);">
+		<span class="texto1" style="font-family:proximanovasemibold;font-size:20px;color:rgba(0,0,0,0.89);">Você
+			pagará</span>
+		<span class="texto2" id="texto_valor_total_do_pedido_fixo"
+			style="font-family:proximanovasemibold;font-size:20px;color:rgba(0,0,0,0.89);"></span>
+	</div>
+	<!--código copiado-->
+	<div id="codigoCopiado"
+		style="padding:16px;position:fixed;width:calc(100vw - 52px);height:max-content;left:10px;bottom:16px;background-color:#00a650;display:none;align-items:center;z-index:105;box-shadow: 0 -2px 8px 2px rgba(0,0,0,.15);border-radius:8px;">
+		<span id="textoCodigoCopiado"
+			style="margin:0;font-family:proximanovaregular;font-size:14px;color:#ffffff;opacity:.9;">Código copiado com
+			sucesso</span>
+	</div>
+
+	<main>
+		<span id="mobile"></span><span id="desktop"></span>
+
+		<div id="formas_de_pagamento" style="width:100%;display:flex;flex-flow:column;">
+			<div style="flex-grow:1;padding:20px;display:flex;">
+				<svg onclick="ir_para(&quot;endereço&quot;);" viewBox="0 0 16 16"
+					style="min-width:24px;min-height:24px;max-width:24px;max-height:24px;" fill="none">
+					<path
+						d="M3.44579 7.4L8.32821 2.53685L7.48136 1.68665L1.14868 7.99433L7.48136 14.302L8.32821 13.4518L3.45717 8.6H14.5989V7.4H3.44579Z"
+						fill="black" fill-opacity="0.9"></path>
+				</svg>
+			</div>
+			<div id="div_erro_geral"
+				style="display:none;margin:15px;align-items:center;text-align:left;border:solid 1px #f44336;padding:10px;flex-grow:1;border-radius:6px;">
+				<span id="texto_erro_geral"
+					style="margin:0 auto;display:block;font-family:dinRegular;font-size:14px;color:#f44336;"></span>
+			</div>
+
+			<div style="flex-grow:1;padding:0px 20px 20px;display:flex;flex-flow:column;">
+				<div style="width:100%;display:flex;align-items:center;">
+					<span
+						style="margin-right:10px;font-family:proximanovasemibold;font-size:24px;color:#000000E6;">Escolha
+						como pagar</span>
+				</div>
+			</div>
+
+			<span id="meios-de-pagamento-recomendados"
+				style="display: block; margin: 10px 10px 10px 20px; font-family: proximanovasemibold; font-size: 16px; color: rgba(0, 0, 0, 0.9);">Recomendados</span>
+			<div
+				style="margin:0 20px;flex-grow:1;display:flex;flex-flow:column;background-color:#ffffff;border-radius:6px;border:solid 1px #eaeaea;">
+				<div id="pagamento_via_pix" onclick="forma_de_pagamento(&quot;pix&quot;)"
+					style="padding: 17px 15px; flex-grow: 1; display: flex; align-items: center;">
+					<div
+						style="margin-right:20px;min-width:48px;max-width:48px;min-height:48px;max-height:48px;border-radius:50%;border:solid 1px #eeeeee;background-color:#ffffff;display:flex;align-items:center;">
+						<img src="images/nNfU78q.png" style="margin:0 auto;max-width:24px;max-height:24px;">
+					</div>
+					<div style="flex-grow:1;">
+						<span
+							style="display:block;font-family:proximanovaregular;font-size:16px;font-weight:400;color:#333333;">Pix
+							<span id="texto_desconto_no_pix"
+								style="font-family:proximanovaregular;color:rgb(29, 212, 29);font-weight:bold;font-size:14px;"></span></span>
+						<span
+							style="display:block;margin-top:4px;font-family:proximanovaregular;font-size:14px;font-weight:400;color:#717171;">Aprovação
+							imediata</span>
+					</div>
+					<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="rgba(0, 0, 0, 0.55)"
+						style="margin:0 0 0 auto;min-width:20px;max-width:20px;min-height:20px;max-height:20px;">
+						<path
+							d="M8.27686 4.34644L7.42834 5.19496L12.224 9.99059L7.42334 14.7912L8.27187 15.6397L13.921 9.99059L8.27686 4.34644Z"
+							fill="rgba(0, 0, 0, 0.55)"></path>
+					</svg>
+				</div>
+			</div>
+			<span id="outros-meios-de-pagamento"
+				style="display: none; margin: 25px 10px 10px 20px; font-family: proximanovasemibold; font-size: 16px; color: rgba(0, 0, 0, 0.9);">Outros
+				meios de pagamento</span>
+			<div id="debug"></div>
+		</div>
+
+		<div id="dados_para_nota_fiscal" style="width:100%;display:none;flex-flow:column;">
+			<div style="flex-grow:1;padding:10px;background-color:#ffffff;">
+				<i onclick="voltar_1()" class="material-icons" style="font-size:18px;color:#333333;opacity:.84;"></i>
+				<div style="padding:0 32px 32px 32px;flex-grow:1;text-align:center;">
+					<span
+						style="display:block;margin:0 0 0 -9px;font-family:proximanovalight;font-size:24px;font-weight:300;color:#333333;">Preencha
+						os dados para sua NF-e</span>
+					<span
+						style="display:block;margin:12px 0 0 -9px;font-family:proximanovalight;font-size:16px;font-weight:300;color:#333333;">Essas
+						informações são necessárias para gerar a Nota Fiscal da sua compra.</span>
+				</div>
+			</div>
+			<div style="padding:32px;flex-grow:1;background-color:#ffffff;text-align:left;">
+				<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#333333;">Dados
+					pessoais</span>
+
+				<div style="margin-top:10px;height:14px;text-align:left;"><span id="tituloNomeParaNotaFiscal"
+						style="margin-top:25px;display:none;font-family:proximanovalight;font-size:14px;font-weight:300;color:#717171;">Nome</span>
+				</div>
+				<input type="text" id="nomeParaNotaFiscal"
+					onkeyup="primeiraLetraMaiuscula(&quot;nomeParaNotaFiscal&quot;);"
+					onfocus="effectOne(&quot;focus&quot;,&quot;tituloNomeParaNotaFiscal&quot;,&quot;nomeParaNotaFiscal&quot;,&quot;&quot;);"
+					onblur="effectOne(&quot;blur&quot;,&quot;tituloNomeParaNotaFiscal&quot;,&quot;nomeParaNotaFiscal&quot;,&quot;Nome&quot;);"
+					placeholder="Nome"
+					style="margin-top:-5px;width:100%;height:40px;border:none;border-bottom:solid 1px #ccc;background-color:rgba(0,0,0,0);font-family:proximanovaregular;font-size:18px;color:#333;font-weight:400;outline:0;text-transform:capitalize;">
+				<div style="height:14px;text-align:left;"><span id="erroNomeParaNotaFiscal"
+						style="display:none;font-family:proximanovalight;font-size:12px;font-weight:300;color:#f23d4f;">Preencha
+						este campo</span></div>
+
+				<div style="height:14px;text-align:left;"><span id="tituloSobrenomeParaNotaFiscal"
+						style="margin-top:25px;display:none;font-family:proximanovalight;font-size:14px;font-weight:300;color:#717171;">Sobrenome</span>
+				</div>
+				<input type="text" id="sobrenomeParaNotaFiscal"
+					onfocus="effectOne(&quot;focus&quot;,&quot;tituloSobrenomeParaNotaFiscal&quot;,&quot;sobrenomeParaNotaFiscal&quot;,&quot;&quot;);"
+					onblur="effectOne(&quot;blur&quot;,&quot;tituloSobrenomeParaNotaFiscal&quot;,&quot;sobrenomeParaNotaFiscal&quot;,&quot;Sobrenome&quot;);"
+					placeholder="Sobrenome"
+					style="margin-top:-5px;width:100%;height:40px;border:none;border-bottom:solid 1px #ccc;background-color:rgba(0,0,0,0);font-family:proximanovaregular;font-size:18px;color:#333;font-weight:400;outline:0;text-transform:capitalize;">
+				<div style="height:14px;text-align:left;"><span id="erroSobrenomeParaNotaFiscal"
+						style="display:none;font-family:proximanovalight;font-size:12px;font-weight:300;color:#f23d4f;">Preencha
+						este campo</span></div>
+
+				<div style="height:14px;text-align:left;"><span id="tituloCpfParaNotaFiscal"
+						style="margin-top:25px;display:none;font-family:proximanovalight;font-size:14px;font-weight:300;color:#717171;">CPF</span>
+				</div>
+				<input type="text" id="cpfParaNotaFiscal"
+					onkeyup="mascaraCpf(&quot;cpfParaNotaFiscal&quot;,&quot;erroCpfParaNotaFiscal&quot;,&quot;&quot;);"
+					onfocus="effectOne(&quot;focus&quot;,&quot;tituloCpfParaNotaFiscal&quot;,&quot;cpfParaNotaFiscal&quot;,&quot;&quot;);"
+					onblur="effectOne(&quot;blur&quot;,&quot;tituloCpfParaNotaFiscal&quot;,&quot;cpfParaNotaFiscal&quot;,&quot;CPF&quot;);"
+					placeholder="CPF"
+					style="margin-top:-5px;width:100%;height:40px;border:none;border-bottom:solid 1px #ccc;background-color:rgba(0,0,0,0);font-family:proximanovaregular;font-size:18px;color:#333;font-weight:400;outline:0;">
+				<div style="height:14px;text-align:left;"><span id="erroCpfParaNotaFiscal"
+						style="display:none;font-family:proximanovalight;font-size:12px;font-weight:300;color:#f23d4f;">O
+						CPF é inválido</span></div>
+
+				<div style="height:14px;text-align:left;"><span id="tituloNascimentoParaNotaFiscal"
+						style="margin-top:25px;display:none;font-family:proximanovalight;font-size:14px;font-weight:300;color:#717171;">Data
+						de nascimento</span></div>
+				<input type="text" id="nascimentoParaNotaFiscal" onkeyup="mascaraNascimento(this)"
+					onfocus="effectOne(&quot;focus&quot;,&quot;tituloNascimentoParaNotaFiscal&quot;,&quot;nascimentoParaNotaFiscal&quot;,&quot;&quot;);"
+					onblur="effectOne(&quot;blur&quot;,&quot;tituloNascimentoParaNotaFiscal&quot;,&quot;erroNascimentoParaNotaFiscal&quot;,&quot;CPF&quot;);"
+					placeholder="Data de nascimento"
+					style="margin-top:-5px;width:100%;height:40px;border:none;border-bottom:solid 1px #ccc;background-color:rgba(0,0,0,0);font-family:proximanovaregular;font-size:18px;color:#333;font-weight:400;outline:0;">
+				<div style="height:14px;text-align:left;"><span id="erroNascimentoParaNotaFiscal"
+						style="display:none;font-family:proximanovalight;font-size:12px;font-weight:300;color:#f23d4f;">Data
+						de nascimento inválida</span></div>
+
+				<div onclick="ir_para_revisão()"
+					style="margin:25px 0 0;flex-grow:1;height:50px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+					<span
+						style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Continuar</span>
+				</div>
+			</div>
+		</div>
+
+		<div id="confirmar_pedido" style="width:100%;display:none;flex-flow:column;gap:30px;">
+			<div style="flex-grow:1;padding:10px;background-color:#ffffff;">
+				<i onclick="voltar_1()" class="material-icons" style="font-size:18px;color:#333333;opacity:.84;"></i>
+				<div style="padding:0 14px;flex-grow:1;">
+					<span style="font-family:proximanovasemibold;font-size:24px;color:rgba(0,0,0,.9);">Revise e
+						confirme</span>
+				</div>
+				<div style="padding:24px 14px 24px;flex-grow:1;">
+					<div style="width:100%;display:flex;align-items:center;">
+						<span
+							style="display:block;margin:0 auto 0 0;font-family:proximanovalight;font-size:16px;font-weight:300;color:rgba(0,0,0,0.9);">Produto(s)</span>
+						<span id="valor_total_do_carrinho"
+							style="display:block;margin:0 0 0 auto;font-family:proximanovalight;font-size:16px;font-weight:300;color:rgba(0,0,0,0.9);"></span>
+					</div>
+					<div style="margin-top:10px;width:100%;display:flex;align-items:center;">
+						<span
+							style="display:block;margin:0 auto 0 0;font-family:proximanovalight;font-size:16px;font-weight:300;color:rgba(0,0,0,0.9);">Frete</span>
+						<div style="margin:0 0 0 0 auto;width:max-content;">
+							<span id="valor_do_frete" class="corDoValorDoFrete"
+								style="font-family:proximanovalight;font-size:16px;font-weight:300;color:#39b54a;">Grátis</span>
+						</div>
+					</div>
+					<div style="margin:10px 0;width:100%;height:1px;background-color:#ececec;"></div>
+					<div style="width:100%;display:flex;align-items:center;">
+						<span
+							style="display:block;margin:0 auto 0 0;font-family:proximanovalight;font-size:16px;font-weight:300;color:rgba(0,0,0,0.9);">Subtotal</span>
+						<div style="margin:0 0 0 0 auto;width:max-content;">
+							<span id="valor_total_sem_desconto"
+								style="font-family:proximanovalight;font-size:16px;font-weight:300;color:rgba(0,0,0,0.9);"></span>
+						</div>
+					</div>
+					<div id="div_valor_do_desconto" style="margin-top:10px;width:100%;display:none;align-items:center;">
+						<span
+							style="display:block;margin:0 auto 0 0;font-family:proximanovalight;font-size:16px;font-weight:300;color:rgba(0,0,0,0.9);">Desconto
+							<span id="aliquota_desconto"></span></span>
+						<div style="margin:0 0 0 0 auto;width:max-content;">
+							<span id="valor_do_desconto" class="corDoValorDoFrete"
+								style="font-family:proximanovalight;font-size:18px;font-weight:300;color:#39b54a;"></span>
+						</div>
+					</div>
+					<div style="margin:10px 0;width:100%;height:1px;background-color:#ececec;"></div>
+					<div style="margin-top:10px;width:100%;display:flex;align-items:center;">
+						<span
+							style="display:block;margin:0 auto 0 0;font-family:proximanovasemibold;font-size:20px;color:rgba(0,0,0,0.9);">Você
+							pagará</span>
+						<span
+							style="display:block;margin:0 0 0 auto;font-family:proximanovasemibold;font-size:20px;color:rgba(0,0,0,0.9);"><span
+								id="valor_total_moeda" style="font-size:14px;text-decoration:line-through;"></span>
+							<span id="valor_total_com_desconto"></span></span>
+					</div>
+					<div style="width:100%;display:flex;">
+						<span id="forma-de-pagamento-escolhida"
+							style="font-size:14px;color:#0000008C;font-family:proximanovaregular;margin:0 0 0 auto;">Pix</span>
+					</div>
+
+					<style>
+						.botaoConfirmarPagamento {
+							border-radius: 6px;
+							height: 50px;
+							background-color: #3483fa;
+							display: flex;
+						}
+
+						.botaoConfirmarPagamento::before {
+							content: "";
+							width: 0%;
+							background-color: rgba(255, 255, 255, .171);
+						}
+					</style>
+					<div onclick="confirmar_pedido();"
+						style="margin-top:25px;flex-grow:1;height:50px;position:relative;border-radius:6px;">
+						<div class="botaoConfirmarPagamento"></div>
+						<span
+							style="position:absolute;width:max-content;top:17px;left:calc(50% - 69.203px);font-family:proximanovasemibold;font-size:16px;line-height:16px;color:#ffffff;z-index:10;">Confirmar
+							a compra</span>
+					</div>
+				</div>
+			</div>
+
+			<div id="div-faturamento" style="display:flex;flex-flow:column;gap:10px;margin:0 20px;">
+				<h1 style="margin:0;font-size:14px;font-family:proximanovasemibold;color:#000000E6;font-weight:normal;">
+					Faturamento</h1>
+				<div
+					style="display:flex;flex-flow:column;border-radius:6px;box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .12);background-color:#ffffff;">
+					<div style="display:flex;align-items:center;gap:10px;padding:16px;">
+						<div
+							style="display:flex;align-items:center;width:40px;height:40px;border:solid 1px #eeeeee;border-radius:20px;">
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin:0 auto;">
+								<path d="M11.9793 12.75H7.47527V11.25H11.9793V12.75Z" fill="black" fill-opacity="0.9">
+								</path>
+								<path d="M7.47427 9.75H16.4773V8.25H7.47427V9.75Z" fill="black" fill-opacity="0.9">
+								</path>
+								<path d="M16.4773 6.75H7.47427V5.25H16.4773V6.75Z" fill="black" fill-opacity="0.9">
+								</path>
+								<path fill-rule="evenodd" clip-rule="evenodd"
+									d="M6.99226 23.5138L3.75098 20.5659L3.75309 0.75H20.1985V20.566L16.9573 23.5138L14.466 21.2481L11.9748 23.5138L9.48352 21.2481L6.99226 23.5138ZM5.25105 19.9026L6.99226 21.4862L9.48352 19.2205L11.9748 21.4862L14.466 19.2205L16.9573 21.4862L18.6985 19.9026V2.25H5.25293L5.25105 19.9026Z"
+									fill="black" fill-opacity="0.9"></path>
+							</svg>
+						</div>
+						<div>
+							<h2 id="nome-nota-fiscal"
+								style="margin:0;font-family:proximanovasemibold;font-weight:normal;font-size:14px;color:#000000E6;">
+							</h2>
+							<h3 id="documento-nota-fiscal"
+								style="margin:0;font-family:proximanovaregular;font-weight:normal;font-size:14px;color:#000000E6;">
+							</h3>
+						</div>
+					</div>
+					<div style="margin:0;width:100%;height:1px;background-color:#ececec;"></div>
+					<div onclick="voltar_2()" style="display:flex;align-items:center;padding:16px;">
+						<span
+							style="margin:0 auto 0 0;font-family:proximanovalight;font-size:12px;color:#3483fa;">Modificar
+							dados de faturamento</span>
+					</div>
+				</div>
+			</div>
+
+			<div id="div-entrega" style="display:flex;flex-flow:column;gap:15px;margin:0 20px;">
+				<h1 style="margin:0;font-size:14px;font-family:proximanovasemibold;color:#000000E6;font-weight:normal;">
+					Detalhe da entrega</h1>
+				<div
+					style="display:flex;flex-flow:column;border-radius:6px;box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .12);background-color:#ffffff;">
+					<div style="display:flex;align-items:center;gap:10px;padding:16px;">
+						<div
+							style="display:flex;align-items:center;width:40px;height:40px;border:solid 1px #eeeeee;border-radius:20px;">
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="none" style="margin:0 auto;">
+								<path
+									d="M13.8001 8.40021C13.8001 9.39432 12.9942 10.2002 12.0001 10.2002C11.006 10.2002 10.2001 9.39432 10.2001 8.40021C10.2001 7.40609 11.006 6.60021 12.0001 6.60021C12.9942 6.60021 13.8001 7.40609 13.8001 8.40021Z"
+									fill="black" fill-opacity="0.9"></path>
+								<path fill-rule="evenodd" clip-rule="evenodd"
+									d="M12.6836 22.8402C17.6149 17.0541 20.1061 12.2673 20.1061 8.4073C20.1061 3.92966 16.4763 0.299805 11.9986 0.299805C7.52097 0.299805 3.89111 3.92966 3.89111 8.4073C3.89111 12.2673 6.38231 17.0541 11.3136 22.8402L11.9986 23.6439L12.6836 22.8402ZM5.69111 8.4073C5.69111 4.92377 8.51508 2.0998 11.9986 2.0998C15.4821 2.0998 18.3061 4.92377 18.3061 8.4073C18.3061 11.5703 16.2182 15.7406 11.9986 20.8559C7.77902 15.7406 5.69111 11.5703 5.69111 8.4073Z"
+									fill="black" fill-opacity="0.9"></path>
+							</svg>
+						</div>
+						<div>
+							<h2 id="endereço-de-entrega-1"
+								style="margin:0;font-family:proximanovasemibold;font-weight:normal;font-size:14px;color:#000000E6;">
+							</h2>
+							<h3
+								style="margin:0;font-family:proximanovaregular;font-weight:normal;font-size:14px;color:#000000E6;">
+								Entrega no endereço</h3>
+						</div>
+					</div>
+					<div style="margin:0;width:100%;height:1px;background-color:#ececec;"></div>
+					<div onclick="ir_para(&quot;endereço&quot;)" style="display:flex;align-items:center;padding:16px;">
+						<span
+							style="margin:0 auto 0 0;font-family:proximanovalight;font-size:12px;color:#3483fa;">Alterar
+							endereço</span>
+					</div>
+				</div>
+
+				<div
+					style="display:flex;flex-flow:column;border-radius:6px;box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .12);background-color:#ffffff;">
+					<div style="display:flex;align-items:center;gap:10px;padding:16px;">
+						<div
+							style="display:flex;align-items:center;min-width:40px;min-height:40px;max-width:40px;max-height:40px;border:solid 1px #eeeeee;border-radius:20px;overflow:hidden;">
+							<img id="imagem-do-produto" src=""
+								style="min-width:40px;min-height:40px;max-width:40px;max-height:40px;object-fit: contain;">
+						</div>
+						<div>
+							<div
+								style="max-height:max-content;overflow-x:hidden;display:flex;align-items:center;gap:10px;">
+								<h1
+									style="margin:0;font-family:proximanovaregular;color:rgba(0,0,0,.9);font-size:12px;font-weight:normal;">
+									Envio | </h1>
+								<img src="images/ulfGCun.png" style="max-height:12px;max-width:45px;">
+							</div>
+							<h2 id="prazo-de-entrega-1"
+								style="margin:0;font-family:proximanovasemibold;font-weight:normal;font-size:14px;color:#000000E6;">
+							</h2>
+							<div id="produtos-no-carrinho-1" style="margin:0;display:flex;flex-flow:column;gap:7px;">
+							</div>
+						</div>
+					</div>
+					<div style="margin:0;width:100%;height:1px;background-color:#ececec;"></div>
+					<div onclick="ir_para(&quot;endereço&quot;)" style="display:flex;align-items:center;padding:16px;">
+						<span
+							style="margin:0 auto 0 0;font-family:proximanovalight;font-size:12px;color:#3483fa;">Alterar
+							entrega</span>
+					</div>
+				</div>
+			</div>
+
+			<div id="div-pagamento" style="display:flex;flex-flow:column;gap:10px;margin:0 20px;">
+				<h1 style="margin:0;font-size:14px;font-family:proximanovasemibold;color:#000000E6;font-weight:normal;">
+					Detalhe do pagamento</h1>
+				<div
+					style="display:flex;flex-flow:column;border-radius:6px;box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .12);background-color:#ffffff;">
+					<div style="display:flex;align-items:center;gap:10px;padding:16px;">
+						<div
+							style="display:flex;align-items:center;width:40px;height:40px;border:solid 1px #eeeeee;border-radius:20px;">
+							<img id="icone_forma_de_pagamento_escolhida"
+								style="min-width:26px;max-width:26px;object-fit: contain;margin:0 auto;">
+						</div>
+						<div>
+							<h2 id="forma-de-pagamento-escolhida-1"
+								style="margin:0;font-family:proximanovasemibold;font-weight:normal;font-size:14px;color:#000000E6;">
+							</h2>
+							<h3 id="valor-total-1"
+								style="margin:0;font-family:proximanovaregular;font-weight:normal;font-size:14px;color:#000000E6;">
+							</h3>
+							<h4
+								style="margin:0;font-family:proximanovaregular;font-weight:normal;font-size:12px;color:#0000008C;">
+								Ao confirmar a compra, você terá as informações para pagar.</h4>
+							<h4
+								style="margin:2px 0 0;font-family:proximanovaregular;font-weight:normal;font-size:12px;color:#0000008C;display:flex;align-items:center;gap:5px;">
+								<svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+									<path fill-rule="evenodd" clip-rule="evenodd"
+										d="M13.8249 6.99986C13.8249 10.7692 10.7692 13.8249 6.99986 13.8249C3.23049 13.8249 0.174805 10.7692 0.174805 6.99986C0.174805 3.23049 3.23049 0.174805 6.99986 0.174805C10.7692 0.174805 13.8249 3.23049 13.8249 6.99986ZM9.09538 9.75141V10.6264H5.19452V9.75141H6.4795V6.49813H5.50795V5.62313H7.75554V9.75141H9.09538ZM7.76975 4.00837C7.76975 4.42416 7.43268 4.76123 7.01688 4.76123C6.60109 4.76123 6.26402 4.42416 6.26402 4.00837C6.26402 3.59257 6.60109 3.2555 7.01688 3.2555C7.43268 3.2555 7.76975 3.59257 7.76975 4.00837ZM1.2248 6.99986C1.2248 10.1893 3.81039 12.7749 6.99986 12.7749C10.1893 12.7749 12.7749 10.1893 12.7749 6.99986C12.7749 3.81039 10.1893 1.2248 6.99986 1.2248C3.81039 1.2248 1.2248 3.81039 1.2248 6.99986Z"
+										fill="black" fill-opacity="0.55"></path>
+								</svg> Pague agora para garantir sua compra.
+							</h4>
+						</div>
+					</div>
+					<div style="margin:0;width:100%;height:1px;background-color:#ececec;"></div>
+					<div onclick="voltar_1()" style="display:flex;align-items:center;padding:16px;">
+						<span
+							style="margin:0 auto 0 0;font-family:proximanovalight;font-size:12px;color:#3483fa;">Alterar
+							forma de pagamento</span>
+					</div>
+				</div>
+			</div>
+
+			<div style="margin-top:10px;flex-grow:1;padding:32px;text-align:center;background-color:#ffffff;">
+				<div onclick="confirmar_pedido()" style="flex-grow:1;height:50px;position:relative;border-radius:6px;">
+					<div class="botaoConfirmarPagamento"></div>
+					<span
+						style="position:absolute;width:max-content;top:17px;left:calc(50% - 69.203px);font-family:proximanovasemibold;font-size:16px;line-height:16px;color:#ffffff;z-index:10;">Confirmar
+						a compra</span>
+				</div>
+			</div>
+		</div>
+		<div id="pedido_finalizado_via_pix"
+			style="margin:16px;padding:16px;flex-grow:1;background-color:#ffffff;border-radius:6px;box-shadow: 0 1px 2px 0 rgba(0,0,0,.1);display:none;flex-flow:column;">
+			<div style="height:max-content;padding:32px;background-color:#00a650;">
+				<i onclick="voltar_1();" class="material-icons"
+					style="font-size:20px;color:#ffffff;opacity:.9;font-weight:bold;"></i>
+				<div style="margin-top:17px;flex-grow:1;display:flex;align-items:center;">
+					<span style="margin-right:5px;font-family:proximanovasemibold;font-size:18px;color:#ffffff;">Pague
+						<b id="valor_a_pagar_no_pix_1"></b> via Pix para garantir sua compra</span>
+					<div id="imagens_dos_produtos_pix"
+						style="border:solid 2px rgba(255,255,255,0.2);border-radius:50%;min-width:48px;max-width:48px;height:48px;overflow:hidden;">
+					</div>
+				</div>
+			</div>
+			<span
+				style="margin:10px auto;display:block;font-family:proximanovaregular;font-weight:bold;font-size:16px;color:rgba(0,0,0,.9);">Pagamento
+				via Pix</span>
+			<div style="margin:10px 0 0;display:flex;align-items:center;">
+				<span
+					style="margin:0 5px 0 auto;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Valor
+					total: </span>
+				<span id="valor_a_pagar_no_pix_2"
+					style="margin:0 auto 0 0;font-family:nunitoextrabold;font-size:14px;color:#00a650;"></span>
+			</div>
+			<div style="flex-grow:1;text-align:center;">
+				<span style="margin-top:10px;font-family:helvetica;color:rgba(0,0,0,.9);font-size:14px;">Esse código tem
+					válidade de <b>30 minutos</b></span>
+				<div style="height:10px;"></div>
+				<i class="material-icons relogioTimePromo"
+					style="display:block;font-size:20px;color:#00a650;transition: all 1s linear 0.1s;"></i>
+				<span id="timer_do_pix"
+					style="font-family:helvetica;font-weight:bold;color:#00a650;font-size:14px;">30:00</span>
+				<div style="height:5px;"></div>
+			</div>
+			<span
+				style="margin:10px 0 5px;display:block;font-family:proximanovaregular;font-size:16px;color:#333333;">Código
+				Pix:</span>
+			<div style="padding:5px 10px;flex-grow:1;border-radius:6px;border:solid 1px rgba(0,0,0,.1);display:flex;">
+				<div style="flex-grow:1;overflow:hidden;">
+					<input type="text" id="código_pix"
+						style="width:100%;height:40px;outline:0;border:none;background-color:rgba(0,0,0,0);font-family:proximanovasemibold;font-size:14px;color:rgba(0,0,0,.55);"
+						disabled="" value="">
+				</div>
+				<div
+					style="margin-left:-10px;display:flex;padding:0 10px;height:40px;align-items:center;background: linear-gradient(90deg,hsla(0,0%,100%,0),#fff 30%,#fff);border-radius:0 6px 6px 0;">
+					<span onclick="copiarCodigo(&quot;código_pix&quot;,&quot;Código copiado!&quot;);"
+						style="margin:0 auto 0 10px;display:block;font-family:proximanovasemibold;font-size:16px;color:#3483fa;">Copiar</span>
+				</div>
+			</div>
+			<div onclick="copiarCodigo(&quot;código_pix&quot;,&quot;Código copiado!&quot;);"
+				style="margin-top:25px;flex-grow:1;height:48px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+				<span style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Copiar
+					código</span>
+			</div>
+
+			<script type="text/javascript" src="js/enviar_comprovante_de_pagamento.js"></script>
+			<style>
+				#campo_para_anexar_comprovante_de_pagamento {
+					display: flex;
+					flex-flow: column;
+					gap: 10px;
+				}
+
+				#campo_para_anexar_comprovante_de_pagamento p {
+					font-family: proximanovaregular;
+				}
+
+				#botao_anexar_comprovante_de_pagamento {
+					font-size: 16px;
+					margin: 10px 0;
+					background-color: white;
+					border: solid 1px #3483fa;
+					border-radius: 6px;
+					min-height: 48px;
+					max-height: 48px;
+					font-family: proximanovasemibold;
+					color: #3483fa;
+				}
+
+				#div_anexar_comprovante_de_pagamento {
+					display: none;
+					flex-flow: column;
+					gap: 10px;
+				}
+
+				#div_anexar_comprovante_de_pagamento>button {
+					font-size: 16px;
+					background-color: #3483fa;
+					border: solid 1px #3483fa;
+					border-radius: 6px;
+					min-height: 48px;
+					max-height: 48px;
+					font-family: proximanovasemibold;
+					color: #ffffff;
+				}
+
+				#comprovante_anexado {
+					font-size: 16px;
+					color: #333333;
+					font-weight: normal;
+					display: none;
+					margin: 15px 0 0;
+				}
+
+				.aguarde-botão {
+					margin: 0 auto;
+					border-radius: 100%;
+					min-height: 32px;
+					min-width: 32px;
+					max-width: 32px;
+					max-height: 32px;
+					border: 4px solid transparent;
+					background: linear-gradient(#3483fa, #3483fa) padding-box padding-box, conic-gradient(from -90deg at 52.08% 50%, rgb(255, 255, 255) 0deg, rgb(212, 227, 238) 360deg) border-box border-box;
+					animation: 1.4s linear 0s infinite normal none running cilQsd;
+				}
+
+				@keyframes cilQsd {
+					0% {
+						transform: rotate(0deg);
+					}
+
+					100% {
+						transform: rotate(360deg);
+					}
+				}
+			</style>
+			<div id="campo_para_anexar_comprovante_de_pagamento" style="display: flex;">
+				<button id="botao_anexar_comprovante_de_pagamento" onclick="ja_paguei(this)">Já fiz o pagamento</button>
+				<div id="div_anexar_comprovante_de_pagamento">
+					<p>Envie o comprovante de pagamento para agilizar a aprovação da sua compra</p>
+					<input type="file" id="comprovante_de_pagamento">
+					<button onclick="enviar_comprovante_de_pagamento(this)">Enviar comprovante</button>
+				</div>
+				<p id="comprovante_anexado">Comprovante recebido com sucesso, em breve você receberá a confirmação do
+					seu pagamento.</p>
+			</div>
+
+			<div style="margin:25px 0;flex-grow:1;height:1px;background-color:rgba(0,0,0,.1);"></div>
+			<span style="display:block;font-family:proximanovasemibold;font-size:16px;color:#333333;">Você também pode
+				pagar pelo QR Code Pix</span>
+			<span
+				style="margin-top:5px;display:block;font-family:proximanovaregular;font-size:14px;font-weight:400;color:rgba(0,0,0,.55);">Escolha
+				pagar via Pix pelo seu Internet Banking ou app de pagamentos. Depois, filme este código:</span>
+
+			<img id="qr_code_pix" style="margin:20px auto;width:148px;height:148px;" src="">
+			<div style="margin:25px 0;flex-grow:1;height:1px;background-color:rgba(0,0,0,.1);"></div>
+			<div style="margin-top:20px;width:100%;display:flex;">
+				<span
+					style="display:block;font-family:proximanovasemibold;font-size:16px;color:#333333;">1.&nbsp;</span>
+				<span
+					style="display:block;font-family:proximanovaregular;font-size:16px;font-weight:300;color:#333333;">Acesse
+					seu Internet Banking ou app de pagamentos.</span>
+			</div>
+			<div style="margin-top:10px;width:100%;display:flex;">
+				<span
+					style="display:block;font-family:proximanovasemibold;font-size:16px;color:#333333;">2.&nbsp;</span>
+				<span
+					style="display:block;font-family:proximanovaregular;font-size:16px;font-weight:300;color:#333333;">Escolha
+					pagar via Pix.</span>
+			</div>
+			<div style="margin-top:10px;width:100%;display:flex;">
+				<span
+					style="display:block;font-family:proximanovasemibold;font-size:16px;color:#333333;">3.&nbsp;</span>
+				<span
+					style="display:block;font-family:proximanovaregular;font-size:16px;font-weight:300;color:#333333;">Cole
+					o código Pix e finalize o pagamento.</span>
+			</div>
+		</div>
+		<div id="pedido_finalizado_via_boleto"
+			style="margin:16px;padding:16px;flex-grow:1;background-color:#ffffff;border-radius:6px;box-shadow: 0 1px 2px 0 rgba(0,0,0,.1);display:none;flex-flow:column;">
+			<div style="height:max-content;padding:32px;background-color:#00a650;">
+				<i onclick="voltar_1();" class="material-icons"
+					style="font-size:20px;color:#ffffff;opacity:.9;font-weight:bold;"></i>
+				<div style="margin-top:17px;flex-grow:1;display:flex;align-items:center;">
+					<span style="margin-right:5px;font-family:proximanovasemibold;font-size:18px;color:#ffffff;">Pague
+						<b id="valor_a_pagar_no_boleto_1"></b> via Boleto para garantir sua compra</span>
+					<div id="imagens_dos_produtos_boleto"
+						style="border:solid 2px rgba(255,255,255,0.2);border-radius:50%;min-width:48px;max-width:48px;height:48px;overflow:hidden;">
+					</div>
+				</div>
+			</div>
+
+			<span
+				style="display:block;font-family:proximanovaregular;font-size:16px;font-weight:400;color:#414141;margin-top:25px;">O
+				boleto vence <span id="vencimento_do_boleto"></span></span>
+
+			<span
+				style="margin-top:10px;display:block;font-family:proximanovaregular;font-size:14px;font-weight:300;color:#717171;">Para
+				pagar pelo Internet Banking, copie a linha digitável ou escaneie o código de barras. Para pagar em
+				qualquer banco, caixa eletrônico ou lotérica, por favor, imprima o boleto.</span>
+
+			<div style="margin-top:25px;width:100%;display:flex;">
+				<i class="material-icons" style="font-size:18px;color:rgba(0,0,0,.9);"></i>
+				<span
+					style="margin-left:10px;display:block;font-family:proximanovaregular;font-size:14px;color:rgba(0,0,0,.9);">Se
+					o pagamento é feito de segunda a sexta, é creditado no dia seguinte. Se você paga no fim de semana,
+					será creditado na segunda-feira.</span>
+			</div>
+
+			<div style="width:100%;text-align:left;word-break:break-all;">
+				<span id="código_do_boleto"
+					style="margin-top:20px;display:block;font-family:proximanovaregular;font-size:14px;color:#414141;border:solid 1px #e7e7e7;border-radius:5px;padding:10px;"></span>
+			</div>
+			<div onclick="copiarCodigo(&quot;código_do_boleto&quot;,&quot;Código copiado!&quot;);"
+				style="margin-top:25px;flex-grow:1;min-height:48px;max-height:48px;background-color:#3483fa;border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+				<span style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#ffffff;">Copiar código
+					do boleto</span>
+			</div>
+			<div id="link_do_boleto" onclick="imprimirBoleto();"
+				style="margin-top:10px;flex-grow:1;min-height:48px;max-height:48px;background-color:rgba(65,137,230,.15);border-radius:6px;display:flex;align-items:center;-webkit-tap-highlight-color:transparent;">
+				<span style="margin:0 auto;font-family:proximanovasemibold;font-size:16px;color:#3483fa;">Imprimir
+					boleto</span>
+			</div>
+		</div>
+
+		<div id="progresso"></div>
+	</main>
+
+	<footer style="width:100%;border-top:solid 1px #ededed;display:none;align-items:center;">
+		<div style="margin:25px;flex-grow:1;word-break:break-word;">
+			<span style="display:block;font-family:proximanovaregular;font-size:12px;color:#333333;">Termos e condições
+				Como cuidamos da sua privacidade Acessibilidade Informações sobre seguros Blog Afiliados
+				Tendências</span>
+			<span id="cnpj-da-empresa"
+				style="display:block;font-family:proximanovaregular;font-size:12px;color:#888888;">CNPJ:
+				03.007.331/0001-41</span>
+		</div>
+	</footer>
+
+
+</body>
+
+</html>

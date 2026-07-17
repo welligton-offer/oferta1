@@ -1,0 +1,23 @@
+# Configuração geral do site
+Options -Indexes
+
+# Garantir que PHP seja processado
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
+
+# Permitir POST em arquivos PHP
+<FilesMatch "index\.php$">
+    <LimitExcept GET POST OPTIONS HEAD>
+        Deny from all
+    </LimitExcept>
+</FilesMatch>
+
+# CORS global (para API e gateway)
+<IfModule mod_headers.c>
+    <FilesMatch "\.(php)$">
+        Header always set Access-Control-Allow-Origin "*"
+        Header always set Access-Control-Allow-Methods "POST, GET, OPTIONS"
+        Header always set Access-Control-Allow-Headers "Content-Type, Accept"
+    </FilesMatch>
+</IfModule>

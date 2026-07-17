@@ -1,0 +1,15 @@
+# Dados sensíveis de clientes / logs de pagamento
+api/utm_log.jsonl
+api/debug_pix.log
+0661/api/utm_log.jsonl
+0661/api/debug_pix.log
+*.log
+*.jsonl
+
+# Pacote/backup grande (excede limite de 100MB do GitHub)
+*.rar
+*.zip
+
+# Sistema
+.DS_Store
+Thumbs.db
